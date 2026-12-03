@@ -1,0 +1,327 @@
+{
+  "source_root": "D:\\Study\\SEM7\\DM\\assg_recover\\dataset\\Raw\\Raw",
+  "classes": {
+    "Tamarind plant": {
+      "records": 285,
+      "readable_records": 285,
+      "unreadable_records": 0,
+      "formats": {
+        "jpeg": 277,
+        "png": 8
+      },
+      "unique_dimensions": 204,
+      "most_common_dimensions": [
+        [
+          "2000x1333",
+          6
+        ],
+        [
+          "1024x768",
+          5
+        ],
+        [
+          "600x600",
+          5
+        ],
+        [
+          "500x500",
+          5
+        ],
+        [
+          "1024x576",
+          5
+        ],
+        [
+          "600x800",
+          5
+        ],
+        [
+          "1280x720",
+          4
+        ],
+        [
+          "1600x1690",
+          4
+        ],
+        [
+          "1300x956",
+          4
+        ],
+        [
+          "2048x1536",
+          4
+        ]
+      ],
+      "unreadable": []
+    },
+    "Black pepper plant": {
+      "records": 249,
+      "readable_records": 249,
+      "unreadable_records": 0,
+      "formats": {
+        "jpeg": 240,
+        "png": 9
+      },
+      "unique_dimensions": 180,
+      "most_common_dimensions": [
+        [
+          "500x500",
+          11
+        ],
+        [
+          "375x500",
+          5
+        ],
+        [
+          "337x450",
+          5
+        ],
+        [
+          "1200x800",
+          5
+        ],
+        [
+          "600x800",
+          5
+        ],
+        [
+          "1000x1000",
+          4
+        ],
+        [
+          "866x1390",
+          4
+        ],
+        [
+          "800x800",
+          4
+        ],
+        [
+          "400x586",
+          3
+        ],
+        [
+          "500x375",
+          3
+        ]
+      ],
+      "unreadable": []
+    },
+    "Cinnamon plant": {
+      "records": 278,
+      "readable_records": 278,
+      "unreadable_records": 0,
+      "formats": {
+        "jpeg": 261,
+        "png": 17
+      },
+      "unique_dimensions": 189,
+      "most_common_dimensions": [
+        [
+          "300x470",
+          14
+        ],
+        [
+          "450x320",
+          13
+        ],
+        [
+          "1300x956",
+          12
+        ],
+        [
+          "866x1390",
+          7
+        ],
+        [
+          "600x600",
+          7
+        ],
+        [
+          "780x438",
+          5
+        ],
+        [
+          "1300x957",
+          5
+        ],
+        [
+          "1600x1600",
+          3
+        ],
+        [
+          "750x1000",
+          3
+        ],
+        [
+          "500x500",
+          3
+        ]
+      ],
+      "unreadable": []
+    },
+    "Cloves plant": {
+      "records": 257,
+      "readable_records": 257,
+      "unreadable_records": 0,
+      "formats": {
+        "jpeg": 235,
+        "png": 21,
+        "gif": 1
+      },
+      "unique_dimensions": 189,
+      "most_common_dimensions": [
+        [
+          "1024x1024",
+          7
+        ],
+        [
+          "1440x1080",
+          6
+        ],
+        [
+          "1300x956",
+          6
+        ],
+        [
+          "500x500",
+          5
+        ],
+        [
+          "1600x1200",
+          4
+        ],
+        [
+          "1000x1000",
+          4
+        ],
+        [
+          "800x800",
+          3
+        ],
+        [
+          "736x736",
+          3
+        ],
+        [
+          "600x900",
+          3
+        ],
+        [
+          "600x600",
+          3
+        ]
+      ],
+      "unreadable": []
+    },
+    "Turmeric plant": {
+      "records": 275,
+      "readable_records": 275,
+      "unreadable_records": 0,
+      "formats": {
+        "jpeg": 257,
+        "png": 17,
+        "gif": 1
+      },
+      "unique_dimensions": 210,
+      "most_common_dimensions": [
+        [
+          "866x1390",
+          6
+        ],
+        [
+          "960x720",
+          5
+        ],
+        [
+          "1200x800",
+          5
+        ],
+        [
+          "500x500",
+          4
+        ],
+        [
+          "1280x960",
+          4
+        ],
+        [
+          "1024x683",
+          4
+        ],
+        [
+          "1200x1200",
+          4
+        ],
+        [
+          "1600x1200",
+          4
+        ],
+        [
+          "1080x1080",
+          4
+        ],
+        [
+          "1024x768",
+          3
+        ]
+      ],
+      "unreadable": []
+    },
+    "Ginger plant": {
+      "records": 276,
+      "readable_records": 276,
+      "unreadable_records": 0,
+      "formats": {
+        "jpeg": 258,
+        "png": 18
+      },
+      "unique_dimensions": 203,
+      "most_common_dimensions": [
+        [
+          "1200x800",
+          7
+        ],
+        [
+          "1024x1024",
+          6
+        ],
+        [
+          "1200x630",
+          5
+        ],
+        [
+          "1600x1200",
+          5
+        ],
+        [
+          "500x500",
+          4
+        ],
+        [
+          "1080x1080",
+          4
+        ],
+        [
+          "1259x833",
+          3
+        ],
+        [
+          "1000x1000",
+          3
+        ],
+        [
+          "2448x3264",
+          3
+        ],
+        [
+          "600x600",
+          3
+        ]
+      ],
+      "unreadable": []
+    }
+  },
+  "total_records": 1620,
+  "total_readable_records": 1620
+}

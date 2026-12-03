@@ -1,0 +1,1621 @@
+class,source,target,status,reason,sha256
+Tamarind plant,D:\Study\SEM7\DM\assg_recover\dataset\Raw\Raw\Tamarind plant\raw\175.jpg,,excluded,duplicate,
+Tamarind plant,Tamarind plant\raw\1.jpg,Tamarind plant\00_1.jpg,selected,first 100 deterministic readable non-duplicate files,6fa8f2d664c308a50362080e86a3942029e06a30c44adb85d7b66f0e675825bc
+Tamarind plant,Tamarind plant\raw\10.jpg,Tamarind plant\00_10.jpg,selected,first 100 deterministic readable non-duplicate files,fb70529f1c24fa6a1ee172907e2eef2f191e598787e852e34ecf5a1aa57efd06
+Tamarind plant,Tamarind plant\raw\100.jpg,Tamarind plant\00_100.jpg,selected,first 100 deterministic readable non-duplicate files,f4f8714972a0be4312c5831055b4496782c6e5d39025760b72dd6151707574e5
+Tamarind plant,Tamarind plant\raw\101.jpeg,Tamarind plant\00_101.jpeg,selected,first 100 deterministic readable non-duplicate files,c6c1c6f7bd9f45d0fbe745d51d286eb4096e997b424f0dd21af22bc8aec2ae09
+Tamarind plant,Tamarind plant\raw\102.jpg,Tamarind plant\00_102.jpg,selected,first 100 deterministic readable non-duplicate files,e78db506748949a4e209563449735625f49190a026fdfe45c99afe07cddcae5a
+Tamarind plant,Tamarind plant\raw\103.jpg,Tamarind plant\00_103.jpg,selected,first 100 deterministic readable non-duplicate files,c5524988cc9092cd2868b5350129aeba12fe5f815ba4215251ec67d1df398aba
+Tamarind plant,Tamarind plant\raw\104.jpg,Tamarind plant\00_104.jpg,selected,first 100 deterministic readable non-duplicate files,095a168440e94ab2db59625043023a969d2fdd6c80a5a32efbdc3d5ceb979a86
+Tamarind plant,Tamarind plant\raw\105.jpg,Tamarind plant\00_105.jpg,selected,first 100 deterministic readable non-duplicate files,7b8bd8368872574aa451009ea04650feabc8bd5e21f2052df3d0a46215413cec
+Tamarind plant,Tamarind plant\raw\106.jpg,Tamarind plant\00_106.jpg,selected,first 100 deterministic readable non-duplicate files,3b44e15b76c0dcbca458b2e0efc28e1f65f91489b8d428f4b625cad1f26e1acd
+Tamarind plant,Tamarind plant\raw\107.jpg,Tamarind plant\00_107.jpg,selected,first 100 deterministic readable non-duplicate files,33317b6c8f0666e042e37f785ac769eb5b792e6bb40e2284710d96cf899ad516
+Tamarind plant,Tamarind plant\raw\108.jpg,Tamarind plant\00_108.jpg,selected,first 100 deterministic readable non-duplicate files,54a17afedb27d0e00acd4f630deb04371f82e7c4257dfd111abfca34b5532938
+Tamarind plant,Tamarind plant\raw\109.jpeg,Tamarind plant\00_109.jpeg,selected,first 100 deterministic readable non-duplicate files,a84f358fc9e80e1ad9251ad9eda8c82f90ada01242e00c3f86783dd9bd3e641c
+Tamarind plant,Tamarind plant\raw\11.jpg,Tamarind plant\00_11.jpg,selected,first 100 deterministic readable non-duplicate files,f883af20f0c10b7479e020cb7902f60957d273151b94cf9913c45b91abebfe75
+Tamarind plant,Tamarind plant\raw\110.jpg,Tamarind plant\00_110.jpg,selected,first 100 deterministic readable non-duplicate files,8d29385f2c90a62f86af6513a58877798024110e201ba9463c80ad23cf24f583
+Tamarind plant,Tamarind plant\raw\111.png,Tamarind plant\00_111.png,selected,first 100 deterministic readable non-duplicate files,e6287683277ea0533217e0bcd126215ab74c2451d79cd4954a992ff09c8e3c21
+Tamarind plant,Tamarind plant\raw\112.jpg,Tamarind plant\00_112.jpg,selected,first 100 deterministic readable non-duplicate files,51fe22bbbefdb29f1bb76160807a117a345fa9784ef397f96ea768faa18b6327
+Tamarind plant,Tamarind plant\raw\113.jpg,Tamarind plant\00_113.jpg,selected,first 100 deterministic readable non-duplicate files,d1b712b76bf548328c5177558c8a528817c4d08d22fe02afa0668a639cc8a455
+Tamarind plant,Tamarind plant\raw\114.jpg,Tamarind plant\00_114.jpg,selected,first 100 deterministic readable non-duplicate files,4d1f55d07322b13671a4888b20d44e36795eab614c54186c36becf046aba4816
+Tamarind plant,Tamarind plant\raw\115.jpg,Tamarind plant\00_115.jpg,selected,first 100 deterministic readable non-duplicate files,9770cb57213665b67b475103d0de6ae9f6047b3597a19b267363728979d9dd3a
+Tamarind plant,Tamarind plant\raw\116.jpg,Tamarind plant\00_116.jpg,selected,first 100 deterministic readable non-duplicate files,77d6d61afada2e1dd59a4648d1ba0cf17754e96542303662700ebe9dadcea260
+Tamarind plant,Tamarind plant\raw\117.jpg,Tamarind plant\00_117.jpg,selected,first 100 deterministic readable non-duplicate files,e126450d74cbf86e26d916d1bb93f570013a62bd3ae30cf21fa9e7e3d9e548dd
+Tamarind plant,Tamarind plant\raw\118.jpg,Tamarind plant\00_118.jpg,selected,first 100 deterministic readable non-duplicate files,4c2fad6a298a78f263c2abe86fdd74385a116050bbd7b9589325315365a42e8e
+Tamarind plant,Tamarind plant\raw\119.jpg,Tamarind plant\00_119.jpg,selected,first 100 deterministic readable non-duplicate files,b1130940fb5e8b816aef1085d36a732b54f9d04869781b34c376c4df354585ed
+Tamarind plant,Tamarind plant\raw\12.jpg,Tamarind plant\00_12.jpg,selected,first 100 deterministic readable non-duplicate files,ea9f4e089a20368f0d73de91efd13819d6d452c9980b4f7d597242cecafa7671
+Tamarind plant,Tamarind plant\raw\120.jpg,Tamarind plant\00_120.jpg,selected,first 100 deterministic readable non-duplicate files,798a4650ef527d1f94c03c93537304401a7a1f0ddc0a8a3f7997b7cc369657d5
+Tamarind plant,Tamarind plant\raw\121.jpg,Tamarind plant\00_121.jpg,selected,first 100 deterministic readable non-duplicate files,297ff8743ef46a606baf873cef9f6d8987c37d41105b486eba0e97f80b0ea3c0
+Tamarind plant,Tamarind plant\raw\122.jpg,Tamarind plant\00_122.jpg,selected,first 100 deterministic readable non-duplicate files,92ac798dd862f4154d03c1cd312b4b7e7c3584614f322efd7c8a643cc4a9e817
+Tamarind plant,Tamarind plant\raw\123.jpg,Tamarind plant\00_123.jpg,selected,first 100 deterministic readable non-duplicate files,07b669f3a161f37174e145e5b292066e33426e4a2ba499665d473f0a46674ec4
+Tamarind plant,Tamarind plant\raw\124.jpg,Tamarind plant\00_124.jpg,selected,first 100 deterministic readable non-duplicate files,6db292f35bd206937ee2b1abf68eba2b18327a1de85add153053575a0d85a267
+Tamarind plant,Tamarind plant\raw\125.jpg,Tamarind plant\00_125.jpg,selected,first 100 deterministic readable non-duplicate files,68259f0ca20f095d1cf1cd38bd84993c77aec2a15fee09835be44e9852f8ee7b
+Tamarind plant,Tamarind plant\raw\126.jpg,Tamarind plant\00_126.jpg,selected,first 100 deterministic readable non-duplicate files,93487e842a0a72baf78e7c4c05c1d4eb9be824f5830f02612b3979da177875f5
+Tamarind plant,Tamarind plant\raw\127.jpg,Tamarind plant\00_127.jpg,selected,first 100 deterministic readable non-duplicate files,8f47f629f53cdfff6cf87040dbd73a6f3f32e7d86aa1107f5f106dac20966661
+Tamarind plant,Tamarind plant\raw\128.png,Tamarind plant\00_128.png,selected,first 100 deterministic readable non-duplicate files,94cf07a61dab229124ee9629919ac25111915f85490047732baac5d87941bb3a
+Tamarind plant,Tamarind plant\raw\129.jpg,Tamarind plant\00_129.jpg,selected,first 100 deterministic readable non-duplicate files,77f0b0ae20d04effc9d638fd438d37899095e579be1bef5b32d9ac13170d6fc1
+Tamarind plant,Tamarind plant\raw\13.jpg,Tamarind plant\00_13.jpg,selected,first 100 deterministic readable non-duplicate files,6f04356206b9db233aa05a8f5b9301512b713be613255f256679adbf99e67d08
+Tamarind plant,Tamarind plant\raw\130.jpg,Tamarind plant\00_130.jpg,selected,first 100 deterministic readable non-duplicate files,35a85ac335743bdd4619d7a800e8d4a5514b0f7efb0f6a7bf06fee83529ef902
+Tamarind plant,Tamarind plant\raw\131.jpg,Tamarind plant\00_131.jpg,selected,first 100 deterministic readable non-duplicate files,ffc9a3643443dc0ae80fdae347e96286383cf08f2d97f30570c02880d9e353b8
+Tamarind plant,Tamarind plant\raw\132.jpg,Tamarind plant\00_132.jpg,selected,first 100 deterministic readable non-duplicate files,f1539df99ff6f643aae5c0337fe391375c21c5e51794cbe8bc092717a497031d
+Tamarind plant,Tamarind plant\raw\133.jpg,Tamarind plant\00_133.jpg,selected,first 100 deterministic readable non-duplicate files,1eab71a85db0712568833315b1874de601bd745d9f9d8fbaf3240a663e9cc5c2
+Tamarind plant,Tamarind plant\raw\134.jpg,Tamarind plant\00_134.jpg,selected,first 100 deterministic readable non-duplicate files,3ceec7632ec13c15cc3f900aeff794ed523b742117f03700572cd4ace5a98c24
+Tamarind plant,Tamarind plant\raw\135.jpg,Tamarind plant\00_135.jpg,selected,first 100 deterministic readable non-duplicate files,3cb154ab3c2b91fe8f5ab364754231a30bb088c4026e9ae9925391f70e81e3c0
+Tamarind plant,Tamarind plant\raw\136.png,Tamarind plant\00_136.png,selected,first 100 deterministic readable non-duplicate files,f24a2c309ef5c70d70d1156d9ccf51467e04747d91bf18fb68208af68bfe08ef
+Tamarind plant,Tamarind plant\raw\137.jpg,Tamarind plant\00_137.jpg,selected,first 100 deterministic readable non-duplicate files,d2d28de6eb117b4e49181ec75991f7f4de74e3c798974aff64adc8c444b9b10b
+Tamarind plant,Tamarind plant\raw\138.jpg,Tamarind plant\00_138.jpg,selected,first 100 deterministic readable non-duplicate files,7ce7151a5b61251ba46963a63edd06e70c3f4d3670e903280141da4f9ad4d1e8
+Tamarind plant,Tamarind plant\raw\139.jpg,Tamarind plant\00_139.jpg,selected,first 100 deterministic readable non-duplicate files,331376b71445bae2ce7e800cdf75b7a66134ab33dedba098a06d57e6eb515825
+Tamarind plant,Tamarind plant\raw\14.jpg,Tamarind plant\00_14.jpg,selected,first 100 deterministic readable non-duplicate files,389f01254d1afc8187ce44b4de4a2713894076c0e06b6e15ed43b9329b4215b1
+Tamarind plant,Tamarind plant\raw\140.jpg,Tamarind plant\00_140.jpg,selected,first 100 deterministic readable non-duplicate files,6f4c3f18ee03ce60f965fb01b602df704bc0b2ba6ee56b52e4d392bdb5ee09f4
+Tamarind plant,Tamarind plant\raw\141.jpg,Tamarind plant\00_141.jpg,selected,first 100 deterministic readable non-duplicate files,8ad2e29b671e20302d9cf67b42ae42cb82d0a6d80046f4b6de942414adc93212
+Tamarind plant,Tamarind plant\raw\142.jpg,Tamarind plant\00_142.jpg,selected,first 100 deterministic readable non-duplicate files,aa0f36530d82d3173aadb7ea0588c2bc4fb170afefdfada2d8578752e6e5f897
+Tamarind plant,Tamarind plant\raw\143.jpg,Tamarind plant\00_143.jpg,selected,first 100 deterministic readable non-duplicate files,255497f776f2202ff1753732e674a077d7d5d3e1b36dce1039704049c3f0731f
+Tamarind plant,Tamarind plant\raw\144.jpeg,Tamarind plant\00_144.jpeg,selected,first 100 deterministic readable non-duplicate files,a3e8cbaf347a87501825b0453ca6add9c89718c38128bf2a13256264c9922c42
+Tamarind plant,Tamarind plant\raw\145.jpg,Tamarind plant\00_145.jpg,selected,first 100 deterministic readable non-duplicate files,1f81244fbfba08f7ac0c380c509af8f444d578ad1bd187aacfb8d89ac1fc25e8
+Tamarind plant,Tamarind plant\raw\146.jpg,Tamarind plant\00_146.jpg,selected,first 100 deterministic readable non-duplicate files,312b885e31325d015ad755c7e3ed976c9aecd51a0a0d897189d24b712ec97beb
+Tamarind plant,Tamarind plant\raw\147.jpg,Tamarind plant\00_147.jpg,selected,first 100 deterministic readable non-duplicate files,7cbe1f1b51edd319c2092396452941afbc25636285f6dd004dc4806857d6d62c
+Tamarind plant,Tamarind plant\raw\148.jpg,Tamarind plant\00_148.jpg,selected,first 100 deterministic readable non-duplicate files,4d1694e0ad02c472cc20f9d80a145ac3a5bd89a2d6aaf965c6c2c2c509a9a2a4
+Tamarind plant,Tamarind plant\raw\149.jpg,Tamarind plant\00_149.jpg,selected,first 100 deterministic readable non-duplicate files,f1f727b3b146286d133451575706b93b2671f52d108d3194ec28af7dab6d2f45
+Tamarind plant,Tamarind plant\raw\15.jpg,Tamarind plant\00_15.jpg,selected,first 100 deterministic readable non-duplicate files,c238ed5254f7a7794fee2d10c4accffa2e5b29c91492d5c789173ca2bebfcde7
+Tamarind plant,Tamarind plant\raw\150.jpg,Tamarind plant\00_150.jpg,selected,first 100 deterministic readable non-duplicate files,2d2ba05f09def6bb83a1d5b58331f53a1ce266942bf253c13e7e6098c4093233
+Tamarind plant,Tamarind plant\raw\151.jpg,Tamarind plant\00_151.jpg,selected,first 100 deterministic readable non-duplicate files,62753111ae1ea9208cb9889508c4b86174cf60b24bcf4b2ca33a2f7170521265
+Tamarind plant,Tamarind plant\raw\152.jpg,Tamarind plant\00_152.jpg,selected,first 100 deterministic readable non-duplicate files,ad821fd7b3beb924cfd2e4b8a48d752093ffa5798a360cc45c5de299dedf57dd
+Tamarind plant,Tamarind plant\raw\153.jpg,Tamarind plant\00_153.jpg,selected,first 100 deterministic readable non-duplicate files,c6b02d2ddd76b256961b76e92f74bed2dfbdfdc98dc99aa0dec37fe8e88cd78e
+Tamarind plant,Tamarind plant\raw\154.jpg,Tamarind plant\00_154.jpg,selected,first 100 deterministic readable non-duplicate files,0d32a91737fb19dcf77f652db7b424a01d0816d82e176eee8424e654ba720d49
+Tamarind plant,Tamarind plant\raw\155.jpg,Tamarind plant\00_155.jpg,selected,first 100 deterministic readable non-duplicate files,a58505356f03ad21004cf0f621107b8df265a0ec308a63c96b05f499330b86fa
+Tamarind plant,Tamarind plant\raw\156.jpg,Tamarind plant\00_156.jpg,selected,first 100 deterministic readable non-duplicate files,522f928d35030a2871bc6bf2c4715f93156f3590a0262a00b84cf2cc79f71a43
+Tamarind plant,Tamarind plant\raw\157.jpg,Tamarind plant\00_157.jpg,selected,first 100 deterministic readable non-duplicate files,3cd992186786087d107a44bbd28bca35d72cb6980c6c9a34a51aa1f4d928666a
+Tamarind plant,Tamarind plant\raw\158.jpg,Tamarind plant\00_158.jpg,selected,first 100 deterministic readable non-duplicate files,05083973c9987bebac057e9a36b35acda82a93495d91904dfc3a546c975db3f0
+Tamarind plant,Tamarind plant\raw\159.jpg,Tamarind plant\00_159.jpg,selected,first 100 deterministic readable non-duplicate files,fbe495cad7fc8efe21f952e1bfe6419137ed8dd7f7991dc1e92888c54c9d8bf0
+Tamarind plant,Tamarind plant\raw\16.jpg,Tamarind plant\00_16.jpg,selected,first 100 deterministic readable non-duplicate files,08b33949c71c818e4a3d2af13df2883169db8362de049009a206536e22665cba
+Tamarind plant,Tamarind plant\raw\160.jpg,Tamarind plant\00_160.jpg,selected,first 100 deterministic readable non-duplicate files,4e533b5340dcf50ec1bd653615438333b41c6e57a4e8ae307b4182f1ee12aa0b
+Tamarind plant,Tamarind plant\raw\161.jpg,Tamarind plant\00_161.jpg,selected,first 100 deterministic readable non-duplicate files,41d479ecb50e936f78fc3e5e8e711567b67e4381843875d3ac6314da379365b8
+Tamarind plant,Tamarind plant\raw\162.jpg,Tamarind plant\00_162.jpg,selected,first 100 deterministic readable non-duplicate files,9075d61c1a655b773d5f8586372744aca8076ff0711efd06e3b89ec913957616
+Tamarind plant,Tamarind plant\raw\163.jpg,Tamarind plant\00_163.jpg,selected,first 100 deterministic readable non-duplicate files,732239d8a2b008eb00ef5ee1b125fb78a78423e31cd25cca62f682f91b176319
+Tamarind plant,Tamarind plant\raw\164.jpg,Tamarind plant\00_164.jpg,selected,first 100 deterministic readable non-duplicate files,b693cfe178566388041207ca97adf7706299ecdf20364cd4f87024b78fd41d5a
+Tamarind plant,Tamarind plant\raw\165.jpg,Tamarind plant\00_165.jpg,selected,first 100 deterministic readable non-duplicate files,c32bf4835df5b25dd4596f23c4b106fa76e5ad400b8789dba7632c300bcfcd06
+Tamarind plant,Tamarind plant\raw\166.jpg,Tamarind plant\00_166.jpg,selected,first 100 deterministic readable non-duplicate files,ccda2a6d8dc483515b00f02c8a0f0f01c9f700070d31288a174c75b9fee7da34
+Tamarind plant,Tamarind plant\raw\167.jpg,Tamarind plant\00_167.jpg,selected,first 100 deterministic readable non-duplicate files,655848d6b84e17d5b2344d31759baec0ea82e23c259a3d56ef1e55275e5566e8
+Tamarind plant,Tamarind plant\raw\168.jpg,Tamarind plant\00_168.jpg,selected,first 100 deterministic readable non-duplicate files,73ab5d2430a98c89f2fee4150d23b3563f2336d63cb5ef8d6cacbcef255ee808
+Tamarind plant,Tamarind plant\raw\169.jpg,Tamarind plant\00_169.jpg,selected,first 100 deterministic readable non-duplicate files,6adeece708fa4abb6215e8b80a4fb71d5528213f304bebf7f5963125c3a52dec
+Tamarind plant,Tamarind plant\raw\17.jpg,Tamarind plant\00_17.jpg,selected,first 100 deterministic readable non-duplicate files,6f9add98b4d89ef41731f8a6f94fc124d4cb5e1754aa477c846e4b5753346d12
+Tamarind plant,Tamarind plant\raw\170.jpg,Tamarind plant\00_170.jpg,selected,first 100 deterministic readable non-duplicate files,641192e3bab2db4b24b9eb0be58477fc7529862af30c370b077a457daef794f6
+Tamarind plant,Tamarind plant\raw\171.jpg,Tamarind plant\00_171.jpg,selected,first 100 deterministic readable non-duplicate files,0d4cbe6ff6b8cce1c9bf1bab8358abaf53c7b44d270ceff020260506bccc872a
+Tamarind plant,Tamarind plant\raw\172.jpg,Tamarind plant\00_172.jpg,selected,first 100 deterministic readable non-duplicate files,5846053a0c215350f3085e02ceb9993ff4bd9e415a0907a69c7e14545c458469
+Tamarind plant,Tamarind plant\raw\173.jpg,Tamarind plant\00_173.jpg,selected,first 100 deterministic readable non-duplicate files,78df20d58e4abcb81f696eab51c076ed71f7ae3949300ac4bb76b52bfab75208
+Tamarind plant,Tamarind plant\raw\174.jpg,Tamarind plant\00_174.jpg,selected,first 100 deterministic readable non-duplicate files,6fe12bc8639555fe4d262e6bab163f03c0345a4e08f2e5c1fce148cd2ba1fb20
+Tamarind plant,Tamarind plant\raw\176.jpg,Tamarind plant\00_176.jpg,selected,first 100 deterministic readable non-duplicate files,e350617eb598661c97f5ad601d8b03f862d804aaff35e2e5009466ed3dc313ee
+Tamarind plant,Tamarind plant\raw\177.png,Tamarind plant\00_177.png,selected,first 100 deterministic readable non-duplicate files,3f6aec888557aac1573a05aa720dbe878df5a811475830bdbf33e5c2d588b92b
+Tamarind plant,Tamarind plant\raw\178.jpg,Tamarind plant\00_178.jpg,selected,first 100 deterministic readable non-duplicate files,1c8c7b6b56f1a978c5d26a9756ad95759d78c26623ddd1fe75c02d961f27b327
+Tamarind plant,Tamarind plant\raw\179.jpg,Tamarind plant\00_179.jpg,selected,first 100 deterministic readable non-duplicate files,4dd45ee13afba78a412712fd599ca26932cea8ac98d0c98db39e251ada1f8459
+Tamarind plant,Tamarind plant\raw\18.jpg,Tamarind plant\00_18.jpg,selected,first 100 deterministic readable non-duplicate files,18246abbf0008ffb02abf4e2e614ab763a0d7b148b73e5caed36dfeaf130bf86
+Tamarind plant,Tamarind plant\raw\180.jpg,Tamarind plant\00_180.jpg,selected,first 100 deterministic readable non-duplicate files,280aa2cee1e959f8aa703a10018af21bfca7e5874c44f6ecd94615fde2ea69b4
+Tamarind plant,Tamarind plant\raw\181.jpg,Tamarind plant\00_181.jpg,selected,first 100 deterministic readable non-duplicate files,a18a95fad1d2e7ee1c0c4729ebb7f356e48bb5599ba0c3e905f356fbec6697b1
+Tamarind plant,Tamarind plant\raw\182.jpg,Tamarind plant\00_182.jpg,selected,first 100 deterministic readable non-duplicate files,c283b86a1274f77a75ed0b7f62e90e1d40620ec2bbfd97713ec94718c8f28b53
+Tamarind plant,Tamarind plant\raw\183.jpg,Tamarind plant\00_183.jpg,selected,first 100 deterministic readable non-duplicate files,2e7674ff4d536a15db6ca3437cffbe83adb2c996d817174358d261071ea3cd7d
+Tamarind plant,Tamarind plant\raw\184.jpg,Tamarind plant\00_184.jpg,selected,first 100 deterministic readable non-duplicate files,46cfe54d1757e9cb7e8f1671dfbb9b38d4ea482807ea40c386b578100925da5c
+Tamarind plant,Tamarind plant\raw\185.jpg,Tamarind plant\00_185.jpg,selected,first 100 deterministic readable non-duplicate files,32634a668f55db3fed6b565744a46fd620102c928427dfe9e92d5fb18c0441ae
+Tamarind plant,Tamarind plant\raw\186.jpg,Tamarind plant\00_186.jpg,selected,first 100 deterministic readable non-duplicate files,98a1665c11670542effa01e495599dd28f73582d72228f2ca18dfa2c8313036e
+Tamarind plant,Tamarind plant\raw\187.jpg,Tamarind plant\00_187.jpg,selected,first 100 deterministic readable non-duplicate files,ddd09816a93599f392c158c26300876440006f4777b55a44caef4753ba5ebd69
+Tamarind plant,Tamarind plant\raw\188.jpg,Tamarind plant\00_188.jpg,selected,first 100 deterministic readable non-duplicate files,8382940e65468a54b7a438e52209657836248fadec7064b7a22d031390657aa8
+Tamarind plant,Tamarind plant\raw\189.jpg,Tamarind plant\00_189.jpg,selected,first 100 deterministic readable non-duplicate files,b16863dfedefde06e742d23d8c287bc8115b5cf971ca34d020caba8ee9bd7c22
+Tamarind plant,Tamarind plant\raw\19.jpg,Tamarind plant\00_19.jpg,selected,first 100 deterministic readable non-duplicate files,1a839c60793ed753655e4a6e651c7862b2ed6f2c6bb7fad319c9e1677cfac885
+Tamarind plant,Tamarind plant\raw\190.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\191.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\192.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\193.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\194.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\195.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\196.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\197.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\198.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\199.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\2.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\20.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\200.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\201.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\202.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\203.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\204.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\205.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\206.jpeg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\207.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\208.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\209.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\21.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\210.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\211.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\212.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\213.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\214.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\215.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\216.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\217.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\218.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\219.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\22.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\220.jpeg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\221.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\222.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\223.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\224.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\225.jpeg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\226.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\227.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\228.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\229.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\23.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\230.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\231.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\232.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\233.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\234.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\235.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\236.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\237.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\238.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\239.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\24.jpeg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\240.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\241.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\242.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\243.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\244.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\245.jpeg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\246.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\247.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\248.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\249.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\25.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\250.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\251.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\252.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\253.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\254.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\255.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\256.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\257.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\258.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\259.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\26.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\260.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\261.png,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\262.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\263.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\264.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\265.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\266.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\267.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\268.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\269.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\27.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\270.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\271.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\272.jpeg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\273.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\274.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\275.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\276.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\277.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\278.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\279.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\28.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\280.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\281.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\282.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\283.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\284.png,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\285.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\29.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\3.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\30.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\31.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\32.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\33.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\34.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\35.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\36.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\37.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\38.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\39.png,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\4.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\40.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\41.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\42.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\43.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\44.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\45.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\46.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\47.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\48.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\49.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\5.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\50.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\51.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\52.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\53.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\54.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\55.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\56.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\57.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\58.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\59.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\6.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\60.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\61.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\62.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\63.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\64.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\65.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\66.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\67.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\68.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\69.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\7.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\70.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\71.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\72.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\73.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\74.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\75.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\76.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\77.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\78.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\79.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\8.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\80.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\81.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\82.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\83.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\84.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\85.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\86.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\87.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\88.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\89.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\9.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\90.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\91.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\92.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\93.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\94.png,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\95.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\96.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\97.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\98.jpg,,excluded,balanced sample cap,
+Tamarind plant,Tamarind plant\raw\99.jpg,,excluded,balanced sample cap,
+Black pepper plant,D:\Study\SEM7\DM\assg_recover\dataset\Raw\Raw\Black pepper plant\raw\180.jpg,,excluded,duplicate,
+Black pepper plant,D:\Study\SEM7\DM\assg_recover\dataset\Raw\Raw\Black pepper plant\raw\193.jpg,,excluded,duplicate,
+Black pepper plant,Black pepper plant\raw\1.jpg,Black pepper plant\01_1.jpg,selected,first 100 deterministic readable non-duplicate files,a6686e6cd2ac651895508487093023d764335d8591fa447e11e9339c16103cc5
+Black pepper plant,Black pepper plant\raw\10.jpg,Black pepper plant\01_10.jpg,selected,first 100 deterministic readable non-duplicate files,a93f9f8c58759e275b03b86d6ecf767bc9cbd5b671aa1d3d8778ff659e1ae89c
+Black pepper plant,Black pepper plant\raw\100.jpg,Black pepper plant\01_100.jpg,selected,first 100 deterministic readable non-duplicate files,11e4a38982fb5a9762bf959e3a36d2398e60ba35ff8a51d50e055720b8847e7e
+Black pepper plant,Black pepper plant\raw\101.jpg,Black pepper plant\01_101.jpg,selected,first 100 deterministic readable non-duplicate files,591b1976d1bbea604050c36eb9e0e12c6cb881a874626af0a4c1a537240e5234
+Black pepper plant,Black pepper plant\raw\102.jpg,Black pepper plant\01_102.jpg,selected,first 100 deterministic readable non-duplicate files,0bfb632ecd364a1c9528d769bef74bc69b947d65eac4bf39fe0cd1e59c4f2482
+Black pepper plant,Black pepper plant\raw\103.jpg,Black pepper plant\01_103.jpg,selected,first 100 deterministic readable non-duplicate files,93b949a7357aefa98b656d811cb8f782235488f68d5d32f3cce5c4b3fa9cfff3
+Black pepper plant,Black pepper plant\raw\104.jpg,Black pepper plant\01_104.jpg,selected,first 100 deterministic readable non-duplicate files,23650b3a7f29e1ba391da8bf21bf775fa583f5f8d3492a36f70efbdad9f2fc58
+Black pepper plant,Black pepper plant\raw\105.jpg,Black pepper plant\01_105.jpg,selected,first 100 deterministic readable non-duplicate files,308742b9f23662f90eca4388e9addd2930ab9b2d0a3e280099dcc490d8d21546
+Black pepper plant,Black pepper plant\raw\106.jpg,Black pepper plant\01_106.jpg,selected,first 100 deterministic readable non-duplicate files,4838260ed7a2a9330ca6aebac3b8015a1afbe0a783d28fec8498d35d2f0760dc
+Black pepper plant,Black pepper plant\raw\107.jpg,Black pepper plant\01_107.jpg,selected,first 100 deterministic readable non-duplicate files,c8445bbc2cf69e99b2b430e355618f6f839b9ba68169f69ac742ba2b5be982e1
+Black pepper plant,Black pepper plant\raw\108.jpg,Black pepper plant\01_108.jpg,selected,first 100 deterministic readable non-duplicate files,d74881deaab7eb83ef671c467c1779d5e8e3e5a0c9d1855fcae35cc84b5028e1
+Black pepper plant,Black pepper plant\raw\109.jpg,Black pepper plant\01_109.jpg,selected,first 100 deterministic readable non-duplicate files,0ea5ba73388fadc4dddd9466a1ae106bfa76804e0874e0490102405e2860f2f9
+Black pepper plant,Black pepper plant\raw\11.jpg,Black pepper plant\01_11.jpg,selected,first 100 deterministic readable non-duplicate files,9e15b740d9950f6e12c59e9920cb4c94096638a57ba75a7920c071400959a06b
+Black pepper plant,Black pepper plant\raw\110.jpg,Black pepper plant\01_110.jpg,selected,first 100 deterministic readable non-duplicate files,a06097be1ef4eee9334ebfed926577fc0eb5a2803d117570fbdebcf04cc7810e
+Black pepper plant,Black pepper plant\raw\111.jpg,Black pepper plant\01_111.jpg,selected,first 100 deterministic readable non-duplicate files,00d35a26c9919d18c2f8a04af96c0501d3fce51435f9c4711780a119e4069f3b
+Black pepper plant,Black pepper plant\raw\112.jpg,Black pepper plant\01_112.jpg,selected,first 100 deterministic readable non-duplicate files,2d72c85a4431a043488ec829e15a53e83cb501c30988e3711fb2c4947a8f4d9e
+Black pepper plant,Black pepper plant\raw\113.jpg,Black pepper plant\01_113.jpg,selected,first 100 deterministic readable non-duplicate files,082bbb62dc70fef024717f8b5fe651b78e0b5f27220c5f949142aadbcfaf08cd
+Black pepper plant,Black pepper plant\raw\114.jpg,Black pepper plant\01_114.jpg,selected,first 100 deterministic readable non-duplicate files,76f9d94de3a60aa19e291ed21cd97d11247697511f75f3660fc48af018db1bf0
+Black pepper plant,Black pepper plant\raw\115.jpg,Black pepper plant\01_115.jpg,selected,first 100 deterministic readable non-duplicate files,0236bddc4032ac25744648f26286a252a78fd6d437fdceeb1e5985fac770b68a
+Black pepper plant,Black pepper plant\raw\116.jpg,Black pepper plant\01_116.jpg,selected,first 100 deterministic readable non-duplicate files,0d698583f34728d02a2dc510212f5154f38592d8b93c0f3a59c36761a66bea95
+Black pepper plant,Black pepper plant\raw\117.jpg,Black pepper plant\01_117.jpg,selected,first 100 deterministic readable non-duplicate files,7378f2c99a75e0e7b6edb17d8255baae07894417c5c0e4d3592231691db1350a
+Black pepper plant,Black pepper plant\raw\118.jpg,Black pepper plant\01_118.jpg,selected,first 100 deterministic readable non-duplicate files,75d76ff673c88efaccfd5661b96ad02cbc719e51de3d7805a4b8cebe142c3d1e
+Black pepper plant,Black pepper plant\raw\119.jpg,Black pepper plant\01_119.jpg,selected,first 100 deterministic readable non-duplicate files,12a22d8fdff39a7abde78e847d785b5ba210ba95aedf6f65443bb4d250d95c8c
+Black pepper plant,Black pepper plant\raw\12.jpg,Black pepper plant\01_12.jpg,selected,first 100 deterministic readable non-duplicate files,fc52216135d3234c31ada5204067a1e73e3643223f38e3771e98c6c997301118
+Black pepper plant,Black pepper plant\raw\120.jpg,Black pepper plant\01_120.jpg,selected,first 100 deterministic readable non-duplicate files,c9bedaccb804a577dd819d536f00796c206b07c7d761b15c6e9e8a0028ebb704
+Black pepper plant,Black pepper plant\raw\121.jpeg,Black pepper plant\01_121.jpeg,selected,first 100 deterministic readable non-duplicate files,35cfdf8a60da9c5eacee3ca77878cbde57caaf8e30caff5e08122eb7265f57b8
+Black pepper plant,Black pepper plant\raw\122.jpg,Black pepper plant\01_122.jpg,selected,first 100 deterministic readable non-duplicate files,bc490f6e6e8a152f7aa819cc9663dc71d79dc5664fefd7aa0204bb42319eac54
+Black pepper plant,Black pepper plant\raw\123.jpg,Black pepper plant\01_123.jpg,selected,first 100 deterministic readable non-duplicate files,1c2dee1d1732a58e6c7b776e03ef8f4e5defd361ef37d587b23735af2f1583ce
+Black pepper plant,Black pepper plant\raw\124.jpg,Black pepper plant\01_124.jpg,selected,first 100 deterministic readable non-duplicate files,ddda714e2193c8afbc0bc5a7fa0cb18325ad332ac03263afcf5889fa04602050
+Black pepper plant,Black pepper plant\raw\125.jpg,Black pepper plant\01_125.jpg,selected,first 100 deterministic readable non-duplicate files,6ecff0f44fb7b7a8bd53b064a11d5bf2f89f450cf71df9ddf89fb3bf86facc20
+Black pepper plant,Black pepper plant\raw\126.jpg,Black pepper plant\01_126.jpg,selected,first 100 deterministic readable non-duplicate files,fb1297076fb3cb4bc72ad48be4037c379aae297315fbcfc86d76c4f56b715c5a
+Black pepper plant,Black pepper plant\raw\127.jpg,Black pepper plant\01_127.jpg,selected,first 100 deterministic readable non-duplicate files,0109442bcd74d166b917498bdb0f293d5675dad9a960d926a009ab8c466ee66d
+Black pepper plant,Black pepper plant\raw\128.jpg,Black pepper plant\01_128.jpg,selected,first 100 deterministic readable non-duplicate files,cd4c25ed008f34458882bfacdd3da5cd19b45f84820899a9ebe935261f45e78e
+Black pepper plant,Black pepper plant\raw\129.jpg,Black pepper plant\01_129.jpg,selected,first 100 deterministic readable non-duplicate files,b1a2e4c7e32b809163af3c35de5f46ec27536161d697e380b706c70f8dbc2956
+Black pepper plant,Black pepper plant\raw\13.jpg,Black pepper plant\01_13.jpg,selected,first 100 deterministic readable non-duplicate files,93f7d945a096bdf2a02fb7cd833716c056199253af9a2a22b0991bf37aab94b3
+Black pepper plant,Black pepper plant\raw\130.jpg,Black pepper plant\01_130.jpg,selected,first 100 deterministic readable non-duplicate files,ad165db4705246d0d806029c6e914b2df5510669d7a64a4734ef8b9e9a8b5bd6
+Black pepper plant,Black pepper plant\raw\131.jpg,Black pepper plant\01_131.jpg,selected,first 100 deterministic readable non-duplicate files,9729d46fdcbdcf3496ee3caa8f5e4a63c5befdafd222b6ed7d6af75842e3522e
+Black pepper plant,Black pepper plant\raw\132.jpg,Black pepper plant\01_132.jpg,selected,first 100 deterministic readable non-duplicate files,400904f814ea97bdd032ef5188c665960901ed99ba9d42e70f3c5169c9e143a3
+Black pepper plant,Black pepper plant\raw\133.jpg,Black pepper plant\01_133.jpg,selected,first 100 deterministic readable non-duplicate files,d123089038ff7a33875a0efdcdd06993e9acb1a6c4a9c13d717badff56ab806f
+Black pepper plant,Black pepper plant\raw\134.jpg,Black pepper plant\01_134.jpg,selected,first 100 deterministic readable non-duplicate files,a086749f199743bf037363a455ab2f80bb175fe214ad0323f66200321ec62cf2
+Black pepper plant,Black pepper plant\raw\135.jpg,Black pepper plant\01_135.jpg,selected,first 100 deterministic readable non-duplicate files,3b64ba6920b5bf4ebbb56bef4a342d01718373a76d24d5f109346649ffa4e1fc
+Black pepper plant,Black pepper plant\raw\136.png,Black pepper plant\01_136.png,selected,first 100 deterministic readable non-duplicate files,94c40309db0cb79a942b4db2635cd262dfca30fa7ddada9a30622375eae60f2e
+Black pepper plant,Black pepper plant\raw\137.jpg,Black pepper plant\01_137.jpg,selected,first 100 deterministic readable non-duplicate files,4f7b022366e1818eef3cda096f0f07be5ffbf95d4809571dc606d6a3525a1dd1
+Black pepper plant,Black pepper plant\raw\138.jpg,Black pepper plant\01_138.jpg,selected,first 100 deterministic readable non-duplicate files,b640b7066f40c54f52161d494f7a36119ae31008c2243e0ca34d62d4b2126ca6
+Black pepper plant,Black pepper plant\raw\139.jpg,Black pepper plant\01_139.jpg,selected,first 100 deterministic readable non-duplicate files,bd9f6b1ca22c38c750a42dc0402bcbbd24197d7553bc244f1d42837988a6d2bc
+Black pepper plant,Black pepper plant\raw\14.jpg,Black pepper plant\01_14.jpg,selected,first 100 deterministic readable non-duplicate files,e8f769d2f33f8803ffd8d565a205cd852ebb3669f2ec42e68359401434a2cbb7
+Black pepper plant,Black pepper plant\raw\140.jpg,Black pepper plant\01_140.jpg,selected,first 100 deterministic readable non-duplicate files,0414b5a0b41149db0f489231914d0e887f7cfbececc8ce41920611e15d2aedad
+Black pepper plant,Black pepper plant\raw\141.jpg,Black pepper plant\01_141.jpg,selected,first 100 deterministic readable non-duplicate files,a875d0f2ba20e938e93901fd75c56eba5dcd284fcdb039a8c6111aa6b5cbb364
+Black pepper plant,Black pepper plant\raw\142.png,Black pepper plant\01_142.png,selected,first 100 deterministic readable non-duplicate files,77596d72ccd02f1a30cf556f2566d623dd50f6a7ed7e828a9d73e15d0c199d07
+Black pepper plant,Black pepper plant\raw\143.jpg,Black pepper plant\01_143.jpg,selected,first 100 deterministic readable non-duplicate files,f3afbb36e714aec85c158d9eec0ee410aaa66092e74dd885000b55746e8ef48a
+Black pepper plant,Black pepper plant\raw\144.jpg,Black pepper plant\01_144.jpg,selected,first 100 deterministic readable non-duplicate files,d1c17c5e121bae2be0a39c49664b65ba49c0b41e571113854f39c32b9a2552f6
+Black pepper plant,Black pepper plant\raw\145.jpg,Black pepper plant\01_145.jpg,selected,first 100 deterministic readable non-duplicate files,67ead27ab15cd5398ce79ab415c881dc9aa6a5058b954ce9d5812426b25f9a0e
+Black pepper plant,Black pepper plant\raw\146.jpeg,Black pepper plant\01_146.jpeg,selected,first 100 deterministic readable non-duplicate files,1484f4f6eb4cd46d4d96cdf2cd72ce186f150da5edad9f508648603804377446
+Black pepper plant,Black pepper plant\raw\147.jpg,Black pepper plant\01_147.jpg,selected,first 100 deterministic readable non-duplicate files,30c96c0b515710d2baa92ce97aab7ee694a69cd2d8701f9a2e8c78a5322b5fe0
+Black pepper plant,Black pepper plant\raw\148.jpg,Black pepper plant\01_148.jpg,selected,first 100 deterministic readable non-duplicate files,28c928b9397fe012b1bfdb6337c0311fe4cf286a5bd56979999dca2d35bf2946
+Black pepper plant,Black pepper plant\raw\149.jpeg,Black pepper plant\01_149.jpeg,selected,first 100 deterministic readable non-duplicate files,815eb102bc542e16cfe1be2646f83c8efbad710f0a8548fbec507081097e670b
+Black pepper plant,Black pepper plant\raw\15.jpg,Black pepper plant\01_15.jpg,selected,first 100 deterministic readable non-duplicate files,1a578b6633328e3bfec87a79d0a0a45ddb16dada1e02e996a20b10006edd23ae
+Black pepper plant,Black pepper plant\raw\150.jpg,Black pepper plant\01_150.jpg,selected,first 100 deterministic readable non-duplicate files,dd5a45f93bd59db768d5c2b35cd29d5a5286e99940e052c380f58c622c214265
+Black pepper plant,Black pepper plant\raw\151.jpg,Black pepper plant\01_151.jpg,selected,first 100 deterministic readable non-duplicate files,416b656991c28c83409e7c2b60698e1702b4d156ddc13ce2a96bf2108c68e942
+Black pepper plant,Black pepper plant\raw\152.jpg,Black pepper plant\01_152.jpg,selected,first 100 deterministic readable non-duplicate files,4b0a8125ac419c0f4f31dc67d8cf273c30104585467d56d86ff5b4a10c8b4e04
+Black pepper plant,Black pepper plant\raw\153.jpg,Black pepper plant\01_153.jpg,selected,first 100 deterministic readable non-duplicate files,1ad21eaf41e80ac70de00a08dd12d21f6ab2ed70ae611a6760eec900a1d16c22
+Black pepper plant,Black pepper plant\raw\154.jpg,Black pepper plant\01_154.jpg,selected,first 100 deterministic readable non-duplicate files,a3bd201003d58a3dd01cf45099313f03d93db281ce98f27732af3fb98faa504d
+Black pepper plant,Black pepper plant\raw\155.jpg,Black pepper plant\01_155.jpg,selected,first 100 deterministic readable non-duplicate files,c6b40dfb6e42f6ef2e3f6d67c356ec0f7e31c5bc7d03b3a96f70fdaf25f4d2c5
+Black pepper plant,Black pepper plant\raw\156.jpg,Black pepper plant\01_156.jpg,selected,first 100 deterministic readable non-duplicate files,9bb86f6df88d1ab0740db35f76a1db04d9d01d9272c07e2fdad6bf960c2ad175
+Black pepper plant,Black pepper plant\raw\157.jpeg,Black pepper plant\01_157.jpeg,selected,first 100 deterministic readable non-duplicate files,87b2ad12e19499c041fb29a51f39fc23840e159b1349d5c1b9903bb15371a719
+Black pepper plant,Black pepper plant\raw\158.jpeg,Black pepper plant\01_158.jpeg,selected,first 100 deterministic readable non-duplicate files,c69844647f2a71e8c99c4bc35f749934e0048f809af016b91cbca6b157cb7d86
+Black pepper plant,Black pepper plant\raw\159.jpg,Black pepper plant\01_159.jpg,selected,first 100 deterministic readable non-duplicate files,32bd8eddc8ae42d7a0d9f775ab452a486d24bd55a9f83a0b85fa2bb08046868a
+Black pepper plant,Black pepper plant\raw\16.jpg,Black pepper plant\01_16.jpg,selected,first 100 deterministic readable non-duplicate files,9974796d89e143a79d873d48de6a31dc1adb428fe2b7ced3b68ab45b2e3d3a3c
+Black pepper plant,Black pepper plant\raw\160.jpg,Black pepper plant\01_160.jpg,selected,first 100 deterministic readable non-duplicate files,9c55e92d411ff36c4161eeba7e0e648ab66dc2910bfadeefbc127753330e0f27
+Black pepper plant,Black pepper plant\raw\161.png,Black pepper plant\01_161.png,selected,first 100 deterministic readable non-duplicate files,98db0aa8d12676401a2292ce91c34d42a5e01d3711ddc157013ce881f74058dc
+Black pepper plant,Black pepper plant\raw\162.jpg,Black pepper plant\01_162.jpg,selected,first 100 deterministic readable non-duplicate files,84448ced0270a054609685e9546bef6d584bdf642ae601bf149e05da73ed9da4
+Black pepper plant,Black pepper plant\raw\163.jpg,Black pepper plant\01_163.jpg,selected,first 100 deterministic readable non-duplicate files,9cf8ffd0af88f6bb21927ee19269daff4854c5d489bbda7343bc96a3f227d422
+Black pepper plant,Black pepper plant\raw\164.jpg,Black pepper plant\01_164.jpg,selected,first 100 deterministic readable non-duplicate files,60793b88686fc5372bd06cdf510a89bb761269833e409670b92be7af90a1d46e
+Black pepper plant,Black pepper plant\raw\165.jpg,Black pepper plant\01_165.jpg,selected,first 100 deterministic readable non-duplicate files,ed01f9d2279dad5e665ec2789b4cfac310ecc451da6b9669d983c789bb54be3b
+Black pepper plant,Black pepper plant\raw\166.jpg,Black pepper plant\01_166.jpg,selected,first 100 deterministic readable non-duplicate files,03cda48fd18036ea57de9bbd11c1f870e591d630c2d0a0692fd5943a4a46c354
+Black pepper plant,Black pepper plant\raw\167.jpg,Black pepper plant\01_167.jpg,selected,first 100 deterministic readable non-duplicate files,bf6cbdd0571edc1936a9a68521bb258708b9776d1bf9da11963a0a015bd62618
+Black pepper plant,Black pepper plant\raw\168.jpg,Black pepper plant\01_168.jpg,selected,first 100 deterministic readable non-duplicate files,93e7f2a993ffa21eda0a50765b9a556a5a005a6a677f4e73867e192a5a699260
+Black pepper plant,Black pepper plant\raw\169.jpg,Black pepper plant\01_169.jpg,selected,first 100 deterministic readable non-duplicate files,83c3760eb680f60c3a5b78ad5c0037616b29f038b32ba0765639d44270b95bac
+Black pepper plant,Black pepper plant\raw\17.jpg,Black pepper plant\01_17.jpg,selected,first 100 deterministic readable non-duplicate files,d4f4b3dd329ad61aed1f4c678ce4e514a88cc80893252294de78558cec193054
+Black pepper plant,Black pepper plant\raw\170.jpg,Black pepper plant\01_170.jpg,selected,first 100 deterministic readable non-duplicate files,b4bf7cdd229c0f2d279347350cfc6c019a2a5717a043b70a2155a5a6c174ec0a
+Black pepper plant,Black pepper plant\raw\171.jpg,Black pepper plant\01_171.jpg,selected,first 100 deterministic readable non-duplicate files,30a958fb82ae3f9276f9d2f72ba301bf53017ca2dedc8849e68c24a29d8c54d8
+Black pepper plant,Black pepper plant\raw\172.jpg,Black pepper plant\01_172.jpg,selected,first 100 deterministic readable non-duplicate files,aca364210dcb1dd915c3cfb4b5334a5248fae507ec9d97c287dd4007db2c25e6
+Black pepper plant,Black pepper plant\raw\173.jpg,Black pepper plant\01_173.jpg,selected,first 100 deterministic readable non-duplicate files,f5ae3266b5ff0b10327125bb7a146c6f71a543ca157b51b56dc937246a12e112
+Black pepper plant,Black pepper plant\raw\174.jpg,Black pepper plant\01_174.jpg,selected,first 100 deterministic readable non-duplicate files,c300ac4ef52a67293c8374e309b18d4a9d9275a43073d4d4d6a679acfc20ff4d
+Black pepper plant,Black pepper plant\raw\175.jpg,Black pepper plant\01_175.jpg,selected,first 100 deterministic readable non-duplicate files,248e65c52c2be708672b2bce24dfb1b1ef46379cb67bb6cc263415c0ede8a583
+Black pepper plant,Black pepper plant\raw\176.jpg,Black pepper plant\01_176.jpg,selected,first 100 deterministic readable non-duplicate files,aabbc419276438acf00f30f2485f24ff04f6494d79eaf7696607d077c4405ce6
+Black pepper plant,Black pepper plant\raw\177.jpeg,Black pepper plant\01_177.jpeg,selected,first 100 deterministic readable non-duplicate files,77e5c9af59d5575c9e3cfa41f8821231e14c2690f939aae88f0371b9f6c21ac6
+Black pepper plant,Black pepper plant\raw\178.jpeg,Black pepper plant\01_178.jpeg,selected,first 100 deterministic readable non-duplicate files,c4d499c14e7ce866f8161c438667272346e0455041ba915aa9337d3fb1c34517
+Black pepper plant,Black pepper plant\raw\179.jpg,Black pepper plant\01_179.jpg,selected,first 100 deterministic readable non-duplicate files,a5fd2503eb137f8c7994d818a5cf872b838e5102582a9f3f28629a72ed0f1fc2
+Black pepper plant,Black pepper plant\raw\18.jpg,Black pepper plant\01_18.jpg,selected,first 100 deterministic readable non-duplicate files,211d1ccb333a9dbbe03eb8c5a3af9df70ff29e0a86554302bab7ef2952c43c10
+Black pepper plant,Black pepper plant\raw\181.png,Black pepper plant\01_181.png,selected,first 100 deterministic readable non-duplicate files,3bdac51d2979844ac9325377dc36a52747aff9674ea4fe496d8b26246033fd34
+Black pepper plant,Black pepper plant\raw\182.jpg,Black pepper plant\01_182.jpg,selected,first 100 deterministic readable non-duplicate files,5ab9bf47dfe99cbbc9e3b38c7c1d61e3b5ddb4dba7bf68d99d2c4a5fa224cc8b
+Black pepper plant,Black pepper plant\raw\183.jpeg,Black pepper plant\01_183.jpeg,selected,first 100 deterministic readable non-duplicate files,77106f0c44fa00c535b5bf7dc612972f4999c3859406033be2ed35a85d6a97c0
+Black pepper plant,Black pepper plant\raw\184.jpg,Black pepper plant\01_184.jpg,selected,first 100 deterministic readable non-duplicate files,1a3f5a62271b11bf37c403d676762daca2a9049e945ad2ab458d0e55700a95ec
+Black pepper plant,Black pepper plant\raw\185.jpg,Black pepper plant\01_185.jpg,selected,first 100 deterministic readable non-duplicate files,86edab14881fb9f8de5c4c0757b4b06a7e4f4a61691c781458571bbedf78c767
+Black pepper plant,Black pepper plant\raw\186.jpg,Black pepper plant\01_186.jpg,selected,first 100 deterministic readable non-duplicate files,96d35ec277931a41703f913cf1d20eadeb457c6efc959ef89e6d823fd8666900
+Black pepper plant,Black pepper plant\raw\187.jpg,Black pepper plant\01_187.jpg,selected,first 100 deterministic readable non-duplicate files,3293fb29b8a12614e00ff876a80434dc0f9b32d3750ae52626f645d268dbcb50
+Black pepper plant,Black pepper plant\raw\188.jpg,Black pepper plant\01_188.jpg,selected,first 100 deterministic readable non-duplicate files,fcc59ab3437133161e9fce3f132ad0bd8ec31aa17822e800c7cea279162df96b
+Black pepper plant,Black pepper plant\raw\189.jpg,Black pepper plant\01_189.jpg,selected,first 100 deterministic readable non-duplicate files,8fe6bd6230c149b90135d3ce7476c590554312455663b703704a1cabea82a1b3
+Black pepper plant,Black pepper plant\raw\19.jpg,Black pepper plant\01_19.jpg,selected,first 100 deterministic readable non-duplicate files,ad964ca1c9f6b73e5872ee113e730a036f7244c611dbcbedeabd8f92034a4f4f
+Black pepper plant,Black pepper plant\raw\190.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\191.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\192.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\194.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\195.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\196.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\197.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\198.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\199.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\2.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\20.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\200.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\201.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\202.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\203.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\204.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\205.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\206.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\207.png,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\208.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\209.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\21.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\210.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\211.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\212.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\213.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\214.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\215.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\216.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\217.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\218.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\219.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\22.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\220.png,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\221.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\222.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\223.png,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\224.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\225.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\226.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\227.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\228.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\229.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\23.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\230.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\231.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\232.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\233.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\234.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\235.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\236.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\237.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\238.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\239.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\24.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\240.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\241.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\242.jpeg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\243.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\244.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\245.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\246.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\247.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\248.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\249.jpeg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\25.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\26.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\27.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\28.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\29.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\3.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\30.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\31.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\32.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\33.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\34.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\35.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\36.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\37.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\38.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\39.jpeg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\4.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\40.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\41.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\42.jpeg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\43.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\44.jpeg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\45.jpeg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\46.png,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\47.jpeg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\48.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\49.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\5.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\50.jpeg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\51.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\52.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\53.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\54.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\55.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\56.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\57.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\58.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\59.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\6.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\60.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\61.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\62.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\63.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\64.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\65.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\66.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\67.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\68.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\69.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\7.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\70.jpeg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\71.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\72.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\73.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\74.jpeg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\75.jpeg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\76.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\77.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\78.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\79.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\8.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\80.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\81.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\82.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\83.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\84.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\85.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\86.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\87.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\88.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\89.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\9.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\90.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\91.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\92.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\93.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\94.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\95.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\96.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\97.png,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\98.jpg,,excluded,balanced sample cap,
+Black pepper plant,Black pepper plant\raw\99.jpg,,excluded,balanced sample cap,
+Cinnamon plant,D:\Study\SEM7\DM\assg_recover\dataset\Raw\Raw\Cinnamon plant\raw\48.jpg,,excluded,duplicate,
+Cinnamon plant,Cinnamon plant\raw\1.jpg,Cinnamon plant\02_1.jpg,selected,first 100 deterministic readable non-duplicate files,77c3e5c2fab821aa13e10796ddafff83c13c3b95acb268965074715e032f4488
+Cinnamon plant,Cinnamon plant\raw\10.jpg,Cinnamon plant\02_10.jpg,selected,first 100 deterministic readable non-duplicate files,0288ddd287be6f2828f99a29e62f47dd821f15d4643a53f620b64c9cae6322bb
+Cinnamon plant,Cinnamon plant\raw\100.jpg,Cinnamon plant\02_100.jpg,selected,first 100 deterministic readable non-duplicate files,6454dcd70d65efcdc4d88f491d255be034084a8ed1281d7f218510690be0bb27
+Cinnamon plant,Cinnamon plant\raw\101.jpg,Cinnamon plant\02_101.jpg,selected,first 100 deterministic readable non-duplicate files,33790cf53d1a79880dcbb7c1e794ee8699d3cf790812c17d3bb306581f01b0c8
+Cinnamon plant,Cinnamon plant\raw\102.jpg,Cinnamon plant\02_102.jpg,selected,first 100 deterministic readable non-duplicate files,2bba01b0dcbfacbe84deead1cd6abd3975a4a08ce851302be40fec244978fd95
+Cinnamon plant,Cinnamon plant\raw\103.jpg,Cinnamon plant\02_103.jpg,selected,first 100 deterministic readable non-duplicate files,5496e8a95306ee7f62c3fe45580eb65ffbeb38e4541fedc479bd77fc58ac03c8
+Cinnamon plant,Cinnamon plant\raw\104.png,Cinnamon plant\02_104.png,selected,first 100 deterministic readable non-duplicate files,aa26f4eac175a58ed81ae6e4a5267a644ad78d479657233a9d55027376a673a0
+Cinnamon plant,Cinnamon plant\raw\105.jpg,Cinnamon plant\02_105.jpg,selected,first 100 deterministic readable non-duplicate files,51ecfa53aab635a896db091d44d9d2fb20092ab764247d54651816bd57437273
+Cinnamon plant,Cinnamon plant\raw\106.jpeg,Cinnamon plant\02_106.jpeg,selected,first 100 deterministic readable non-duplicate files,29a4666cd37c32f1701401ce6f7e2029307067421b10d7b0cc6748d320d8e2da
+Cinnamon plant,Cinnamon plant\raw\107.jpg,Cinnamon plant\02_107.jpg,selected,first 100 deterministic readable non-duplicate files,72c8886fa043f164a2c90c7705821b506b6d2be5ff6d5573f4aa6ff8528ba937
+Cinnamon plant,Cinnamon plant\raw\108.jpg,Cinnamon plant\02_108.jpg,selected,first 100 deterministic readable non-duplicate files,d09ea55514fe4d7a9267abccf99fe37597cc0bb66e990f246cce6e5641015628
+Cinnamon plant,Cinnamon plant\raw\109.jpg,Cinnamon plant\02_109.jpg,selected,first 100 deterministic readable non-duplicate files,106e3f7dd692e5d3ba08f57b84754da7eb8fa239c5f8e0bbd40e4522ecf461d4
+Cinnamon plant,Cinnamon plant\raw\11.jpg,Cinnamon plant\02_11.jpg,selected,first 100 deterministic readable non-duplicate files,b1dadf68e6cc46b05f5c34a101e28f1b6d0df53bb3edad97520d03a71e979425
+Cinnamon plant,Cinnamon plant\raw\110.jpg,Cinnamon plant\02_110.jpg,selected,first 100 deterministic readable non-duplicate files,df1e72ca23d47d067d53576639e4b39451b19cc27e3006175207e961e3b231c0
+Cinnamon plant,Cinnamon plant\raw\111.jpg,Cinnamon plant\02_111.jpg,selected,first 100 deterministic readable non-duplicate files,995738dada0446aeb94d9dc69c13de1410e592a2d3a870cfff9af3a02d7640cd
+Cinnamon plant,Cinnamon plant\raw\112.jpg,Cinnamon plant\02_112.jpg,selected,first 100 deterministic readable non-duplicate files,d26786c33996b348260ba10459f666d0df135c7f42412c7b7ec7d42acbaf6945
+Cinnamon plant,Cinnamon plant\raw\113.jpg,Cinnamon plant\02_113.jpg,selected,first 100 deterministic readable non-duplicate files,202ccffaa3d30178fb08af54c5231bcc48ff36d38f0d72a70db82e5c6456cd94
+Cinnamon plant,Cinnamon plant\raw\114.jpg,Cinnamon plant\02_114.jpg,selected,first 100 deterministic readable non-duplicate files,8aceb78762768aa5d94ba8f201cfa0949611456d0ea42ca930722bcc6c4d66ad
+Cinnamon plant,Cinnamon plant\raw\115.jpeg,Cinnamon plant\02_115.jpeg,selected,first 100 deterministic readable non-duplicate files,8bfd4f17bdd05af400e0042e488d2132f102e375f86b9bd8bd9f2355b44eaa86
+Cinnamon plant,Cinnamon plant\raw\116.jpg,Cinnamon plant\02_116.jpg,selected,first 100 deterministic readable non-duplicate files,4139e871eaf2ccdae242ff870d5cd8e36b92ef0a02da238bfdf6f148ac8e8202
+Cinnamon plant,Cinnamon plant\raw\117.jpg,Cinnamon plant\02_117.jpg,selected,first 100 deterministic readable non-duplicate files,6c1a5c173c66d7981de80fafc68515a15275f741f44d2dd3c58698bb0952f51d
+Cinnamon plant,Cinnamon plant\raw\118.jpg,Cinnamon plant\02_118.jpg,selected,first 100 deterministic readable non-duplicate files,9ad4752cef81949afce32b2a83e3554ce1e8966748ab6c74bcb63f708a8d780e
+Cinnamon plant,Cinnamon plant\raw\119.jpg,Cinnamon plant\02_119.jpg,selected,first 100 deterministic readable non-duplicate files,6c02380f527309bc54cd3f4ef86c5771bfba9e418b68ea690f43daf4355e17ad
+Cinnamon plant,Cinnamon plant\raw\12.jpg,Cinnamon plant\02_12.jpg,selected,first 100 deterministic readable non-duplicate files,bb5dbedfb880a03f49340a3efae5677c780e1b86e0cb8eab088f773ce38d521c
+Cinnamon plant,Cinnamon plant\raw\120.jpg,Cinnamon plant\02_120.jpg,selected,first 100 deterministic readable non-duplicate files,e5bf0e8e2594932c4ac4d4675dc09b31b9dd7dda6023711cd48421ded576e890
+Cinnamon plant,Cinnamon plant\raw\121.jpg,Cinnamon plant\02_121.jpg,selected,first 100 deterministic readable non-duplicate files,351d930734f1abe061ce9e8fa289bfbc2d0982954d8620337c96b09de70d9c20
+Cinnamon plant,Cinnamon plant\raw\122.jpg,Cinnamon plant\02_122.jpg,selected,first 100 deterministic readable non-duplicate files,1cd36638acbd1ba186bbd270b27dd0f02a85ce9144382c3a8102ef42e2ab2abf
+Cinnamon plant,Cinnamon plant\raw\123.jpg,Cinnamon plant\02_123.jpg,selected,first 100 deterministic readable non-duplicate files,0729722a1921fc48a8417442f9b30b5e20c14a7b20cba6a77e5cd431dd8c7608
+Cinnamon plant,Cinnamon plant\raw\124.jpg,Cinnamon plant\02_124.jpg,selected,first 100 deterministic readable non-duplicate files,90b4735d612c155ecda9e9df679797784403158a24ad98684358a7f7938ac8cf
+Cinnamon plant,Cinnamon plant\raw\125.jpg,Cinnamon plant\02_125.jpg,selected,first 100 deterministic readable non-duplicate files,97acb67334815bdc783801fd222835409da5001b452c863475429b6554454f50
+Cinnamon plant,Cinnamon plant\raw\126.jpg,Cinnamon plant\02_126.jpg,selected,first 100 deterministic readable non-duplicate files,ea0904a961e1777dcb0a3f1e8864f5b5ba6a5bb218fbc02ed3ace58b2847b7ab
+Cinnamon plant,Cinnamon plant\raw\127.jpg,Cinnamon plant\02_127.jpg,selected,first 100 deterministic readable non-duplicate files,7371bca8a23b8abc853093d9c14f57bbc4123715e1a434ecc25e8037be052914
+Cinnamon plant,Cinnamon plant\raw\128.jpg,Cinnamon plant\02_128.jpg,selected,first 100 deterministic readable non-duplicate files,3a1e881e80cc5d41e7fee755e0f48897702937c0cc8242dcb0697c4ce5e89f8b
+Cinnamon plant,Cinnamon plant\raw\129.jpg,Cinnamon plant\02_129.jpg,selected,first 100 deterministic readable non-duplicate files,742f5ce2ec7f8efb4a6d2a7263156db4f8fe1883d660ee09336f9803099bc650
+Cinnamon plant,Cinnamon plant\raw\13.jpg,Cinnamon plant\02_13.jpg,selected,first 100 deterministic readable non-duplicate files,769ea3932aebb5164893ccba3ec64604f3f3e000754f986a15c2a8665053e22e
+Cinnamon plant,Cinnamon plant\raw\130.jpg,Cinnamon plant\02_130.jpg,selected,first 100 deterministic readable non-duplicate files,b52c9d22c1aa5e8ee20751d3380f6efd54f812671be205a6c0256b3f94de57d3
+Cinnamon plant,Cinnamon plant\raw\131.jpg,Cinnamon plant\02_131.jpg,selected,first 100 deterministic readable non-duplicate files,72430944ecefefa5de22ce9318130b3474e95940613269109f63172ef2813c78
+Cinnamon plant,Cinnamon plant\raw\132.jpg,Cinnamon plant\02_132.jpg,selected,first 100 deterministic readable non-duplicate files,f6f58faca8f3186380c503927c028f0954f1ad2a05cef7c6a5cafa0acf33863a
+Cinnamon plant,Cinnamon plant\raw\133.jpg,Cinnamon plant\02_133.jpg,selected,first 100 deterministic readable non-duplicate files,e7a42c6a74eb881e44f8d93c2720ca75bde461bcb978604f953804b751a1880a
+Cinnamon plant,Cinnamon plant\raw\134.jpg,Cinnamon plant\02_134.jpg,selected,first 100 deterministic readable non-duplicate files,024204662af7a2ec9b61816964ebf289010af192611ba50eeb0ac4dde66e83f5
+Cinnamon plant,Cinnamon plant\raw\135.png,Cinnamon plant\02_135.png,selected,first 100 deterministic readable non-duplicate files,376a3639ddc01d772dc4d618eed067a20bb47ef476e825ba15865488a373578f
+Cinnamon plant,Cinnamon plant\raw\136.jpg,Cinnamon plant\02_136.jpg,selected,first 100 deterministic readable non-duplicate files,4fdad933d9372aecba61c676504cf7fa551327ae08f5b1f699230e8c2079e8ae
+Cinnamon plant,Cinnamon plant\raw\137.jpg,Cinnamon plant\02_137.jpg,selected,first 100 deterministic readable non-duplicate files,40a5db4bc5c619c5f9478944b5814dd2f297cd1d4f513ee1aeb360f4105ce08c
+Cinnamon plant,Cinnamon plant\raw\138.jpg,Cinnamon plant\02_138.jpg,selected,first 100 deterministic readable non-duplicate files,a3df867d4e0bf052708f1e9e683dab2194b49a495d94b61543ebc522cd76fa52
+Cinnamon plant,Cinnamon plant\raw\139.jpg,Cinnamon plant\02_139.jpg,selected,first 100 deterministic readable non-duplicate files,53545c71e2aa763b4c361fffa77897e4a10283d36a32dd10873dbdb1e7a4de43
+Cinnamon plant,Cinnamon plant\raw\14.jpg,Cinnamon plant\02_14.jpg,selected,first 100 deterministic readable non-duplicate files,d9230ed1dfe5da79e491416881f5afc1b2b5510f077835bd1770e1f960d66b77
+Cinnamon plant,Cinnamon plant\raw\140.jpg,Cinnamon plant\02_140.jpg,selected,first 100 deterministic readable non-duplicate files,54572f1ac660bb67cfc5e08d3684e6c62ec56c98543a42691cfa18699e50c69b
+Cinnamon plant,Cinnamon plant\raw\141.jpg,Cinnamon plant\02_141.jpg,selected,first 100 deterministic readable non-duplicate files,24b411eebbcfe653658849c3f44a0f529c811981eb5f17275857e73ddcca009f
+Cinnamon plant,Cinnamon plant\raw\142.jpg,Cinnamon plant\02_142.jpg,selected,first 100 deterministic readable non-duplicate files,4f92f76366e58d5f59b641ce389336ff77e43dddc37f64fab5084cc0dd3ed698
+Cinnamon plant,Cinnamon plant\raw\143.jpg,Cinnamon plant\02_143.jpg,selected,first 100 deterministic readable non-duplicate files,ebdbddcaf483127cc49ad10fed8da469176910e973b79215bdcb37218e53d4d6
+Cinnamon plant,Cinnamon plant\raw\144.jpg,Cinnamon plant\02_144.jpg,selected,first 100 deterministic readable non-duplicate files,e247dd551bd2195dfeb8c1d7be1bcb2495b0c7012f88021e3979c3318b7e1d98
+Cinnamon plant,Cinnamon plant\raw\145.jpg,Cinnamon plant\02_145.jpg,selected,first 100 deterministic readable non-duplicate files,771c872fadacad62a59794f2535463c2d34fdf9a1c60529bdacf399c668db635
+Cinnamon plant,Cinnamon plant\raw\146.jpg,Cinnamon plant\02_146.jpg,selected,first 100 deterministic readable non-duplicate files,1125f0eea1c99ab707f42768618af67a768554e54a8992d07d159300866abbd6
+Cinnamon plant,Cinnamon plant\raw\147.jpg,Cinnamon plant\02_147.jpg,selected,first 100 deterministic readable non-duplicate files,62b228c801a39ec2f09c0f9e6678425946757c2e0e1f49374c40426ca636544f
+Cinnamon plant,Cinnamon plant\raw\148.jpg,Cinnamon plant\02_148.jpg,selected,first 100 deterministic readable non-duplicate files,8ea380c1738e14c87b133a575180d13128b8f4748a389d03e921a31ce8367af7
+Cinnamon plant,Cinnamon plant\raw\149.jpg,Cinnamon plant\02_149.jpg,selected,first 100 deterministic readable non-duplicate files,e16f36a3efa8a1d1d2db7dd94aa168729fd6a3eed17fa0b31527c636005404fa
+Cinnamon plant,Cinnamon plant\raw\15.jpg,Cinnamon plant\02_15.jpg,selected,first 100 deterministic readable non-duplicate files,05a24cad1da886c2857b73c42846f450e4db9f0b43a4982cefd3a81704249a5a
+Cinnamon plant,Cinnamon plant\raw\150.jpg,Cinnamon plant\02_150.jpg,selected,first 100 deterministic readable non-duplicate files,79a1a3001198cd4c9f01428f9fa1c834ebd29393d226b7cf3c0895e4a549b407
+Cinnamon plant,Cinnamon plant\raw\151.jpg,Cinnamon plant\02_151.jpg,selected,first 100 deterministic readable non-duplicate files,f5ca45b0737d385039c8f91c9ce49ad137e4fa571d65ad7e47c0c329991ae10a
+Cinnamon plant,Cinnamon plant\raw\152.jpeg,Cinnamon plant\02_152.jpeg,selected,first 100 deterministic readable non-duplicate files,094b5d0954e9a0cb19e45bfdc72b84866f1d4dd5b52b5803b18c5078b75500a8
+Cinnamon plant,Cinnamon plant\raw\153.jpg,Cinnamon plant\02_153.jpg,selected,first 100 deterministic readable non-duplicate files,6383912761a5e3350f662e6199f7588c8cc8d07710c8bb857202d493238a58b1
+Cinnamon plant,Cinnamon plant\raw\154.jpg,Cinnamon plant\02_154.jpg,selected,first 100 deterministic readable non-duplicate files,2fb028b3548aa14c9720ceb56fd97d052af1a5b2c59fed623cdbf99ffe13a5c0
+Cinnamon plant,Cinnamon plant\raw\155.jpg,Cinnamon plant\02_155.jpg,selected,first 100 deterministic readable non-duplicate files,6e445e4fa363645d22d604d0a9698dd70b6fe8dc4e2fff5101602f33da482987
+Cinnamon plant,Cinnamon plant\raw\156.jpg,Cinnamon plant\02_156.jpg,selected,first 100 deterministic readable non-duplicate files,9be864cbdad2f48a4b33be8e68cb69fe988fb40f9e6bbfcae08d8b75945c33e5
+Cinnamon plant,Cinnamon plant\raw\157.jpeg,Cinnamon plant\02_157.jpeg,selected,first 100 deterministic readable non-duplicate files,414ad06756652c7036e0b8295ea8e2d017fc99832d659e0c122d2c9975d49f34
+Cinnamon plant,Cinnamon plant\raw\158.jpg,Cinnamon plant\02_158.jpg,selected,first 100 deterministic readable non-duplicate files,e78514691e2f6763502df5a7365cacd8777ef62ec811e791e2584c969a28967b
+Cinnamon plant,Cinnamon plant\raw\159.jpg,Cinnamon plant\02_159.jpg,selected,first 100 deterministic readable non-duplicate files,555c6d8f520e28dfff157c1e406747bb2aed22fa2280a107f7cbd89744f73b30
+Cinnamon plant,Cinnamon plant\raw\16.jpg,Cinnamon plant\02_16.jpg,selected,first 100 deterministic readable non-duplicate files,41cb4db8c14528b94ee86d6b2aa44b7c9a2660a20d4686ebc8d269405a4a2df2
+Cinnamon plant,Cinnamon plant\raw\160.jpg,Cinnamon plant\02_160.jpg,selected,first 100 deterministic readable non-duplicate files,7e2c4ac07dea0e5cdb4e15d5197cc5f4055c5067525f0b7f2afc463abc29a615
+Cinnamon plant,Cinnamon plant\raw\161.jpg,Cinnamon plant\02_161.jpg,selected,first 100 deterministic readable non-duplicate files,5c697fa990751e44146fa3cfeb48aeb831b914201226479d7df91e54b8ca5d36
+Cinnamon plant,Cinnamon plant\raw\162.jpg,Cinnamon plant\02_162.jpg,selected,first 100 deterministic readable non-duplicate files,2cbdb8d1ae840807cc6ea811f6440904b8f816da5525edb618f9d0efbf7787bc
+Cinnamon plant,Cinnamon plant\raw\163.jpeg,Cinnamon plant\02_163.jpeg,selected,first 100 deterministic readable non-duplicate files,da00702d6214c4d69e5e75d375f0df5527dc0a296bcdc4696a63a98872f80122
+Cinnamon plant,Cinnamon plant\raw\164.jpg,Cinnamon plant\02_164.jpg,selected,first 100 deterministic readable non-duplicate files,8074258dd1534800e8402ba4a46110eb9089311d793f037b04e27adfa55e6ef2
+Cinnamon plant,Cinnamon plant\raw\165.jpg,Cinnamon plant\02_165.jpg,selected,first 100 deterministic readable non-duplicate files,d982cb99d8d637f4fab9e29e85960295cc070b3b1895655792c8c666df29e0d1
+Cinnamon plant,Cinnamon plant\raw\166.jpg,Cinnamon plant\02_166.jpg,selected,first 100 deterministic readable non-duplicate files,9b9a31640894598f0e0777cc1ecc914b70465cd71f822de3e2ccc006a9bd1409
+Cinnamon plant,Cinnamon plant\raw\167.png,Cinnamon plant\02_167.png,selected,first 100 deterministic readable non-duplicate files,3f1387fd8032db9e41d3e0f9e1290eef6ab1a573c02c6db05a02e1567dd14f1e
+Cinnamon plant,Cinnamon plant\raw\168.jpg,Cinnamon plant\02_168.jpg,selected,first 100 deterministic readable non-duplicate files,1acefc9143f2e95e5016f59e030ab78698a27860a8f6a24fdca9555665dc0995
+Cinnamon plant,Cinnamon plant\raw\169.jpg,Cinnamon plant\02_169.jpg,selected,first 100 deterministic readable non-duplicate files,e3f452965355f27879b7c0620ef7fc9d6b2aaa48094a57c59c0d7c2c96afd7e2
+Cinnamon plant,Cinnamon plant\raw\17.jpg,Cinnamon plant\02_17.jpg,selected,first 100 deterministic readable non-duplicate files,59d24e3f423c734eb85992f50e9ad83b3d078837ed70e434a06e9404b1315588
+Cinnamon plant,Cinnamon plant\raw\170.jpg,Cinnamon plant\02_170.jpg,selected,first 100 deterministic readable non-duplicate files,c54832bfe7f001aee53d9a0d82bc44b4d5c4cc05eb0ddb3ef67434d4f3edaa9e
+Cinnamon plant,Cinnamon plant\raw\171.jpg,Cinnamon plant\02_171.jpg,selected,first 100 deterministic readable non-duplicate files,feec3880b73e46f384a3094996f8522112151dd1a715250ca791a752a3615878
+Cinnamon plant,Cinnamon plant\raw\172.jpg,Cinnamon plant\02_172.jpg,selected,first 100 deterministic readable non-duplicate files,50d6b7ee8bf362a051b4f46bdd80ba5bfef5c5afc576dad8e794aadd125b73b1
+Cinnamon plant,Cinnamon plant\raw\173.jpg,Cinnamon plant\02_173.jpg,selected,first 100 deterministic readable non-duplicate files,0a5145e5bba4fedf7216d620a8b7420f8d566f2739a86e2f568e5ccf9145b682
+Cinnamon plant,Cinnamon plant\raw\174.jpg,Cinnamon plant\02_174.jpg,selected,first 100 deterministic readable non-duplicate files,f755e338ad7234fd62df321d2ab883078ad41094f664948df68c3d9ffe244dea
+Cinnamon plant,Cinnamon plant\raw\175.jpg,Cinnamon plant\02_175.jpg,selected,first 100 deterministic readable non-duplicate files,709ce744b976f1a5ef8595437637a5b136b4f5afc1262236bc72a3b3906df395
+Cinnamon plant,Cinnamon plant\raw\176.jpg,Cinnamon plant\02_176.jpg,selected,first 100 deterministic readable non-duplicate files,e6f197666a0a9da03fa77186dd5705d8cd3e8126d231d8519707b8fc15eda430
+Cinnamon plant,Cinnamon plant\raw\177.jpg,Cinnamon plant\02_177.jpg,selected,first 100 deterministic readable non-duplicate files,de6b8277e5dc76285a34634e889a36c49602eefca0680163e69a3399a9e82517
+Cinnamon plant,Cinnamon plant\raw\178.jpg,Cinnamon plant\02_178.jpg,selected,first 100 deterministic readable non-duplicate files,6d5e8b3a5f1fb86ca32f45b7936b24826945b36a62b8a5f11d51cf580be6f3c0
+Cinnamon plant,Cinnamon plant\raw\179.jpg,Cinnamon plant\02_179.jpg,selected,first 100 deterministic readable non-duplicate files,143049d16bcb6a9119f6a9193e77009eac77ff99066254d6f5d60d1d06411092
+Cinnamon plant,Cinnamon plant\raw\18.jpg,Cinnamon plant\02_18.jpg,selected,first 100 deterministic readable non-duplicate files,8059274b62df10cd6267465d6a171a36052adffc22dd3204c880951bef59eb14
+Cinnamon plant,Cinnamon plant\raw\180.jpg,Cinnamon plant\02_180.jpg,selected,first 100 deterministic readable non-duplicate files,c960b1b3cc12329fc3998d0fa2135035cc51acfad61c094b3f2be1d5c900eb37
+Cinnamon plant,Cinnamon plant\raw\181.jpg,Cinnamon plant\02_181.jpg,selected,first 100 deterministic readable non-duplicate files,16156aca2ad841f883f156b2b55259b9e1e75f2ede4d2a07de59bd2b21fff33b
+Cinnamon plant,Cinnamon plant\raw\182.jpg,Cinnamon plant\02_182.jpg,selected,first 100 deterministic readable non-duplicate files,12cd02c8e286628f81eb8fe0db149e35ea8f25405e9a51eb32a171715a292329
+Cinnamon plant,Cinnamon plant\raw\183.jpg,Cinnamon plant\02_183.jpg,selected,first 100 deterministic readable non-duplicate files,e175f399a9d0a9dfcbb2d042c05f0df73aad5509b909221c89e5e2d9d811698b
+Cinnamon plant,Cinnamon plant\raw\184.jpg,Cinnamon plant\02_184.jpg,selected,first 100 deterministic readable non-duplicate files,8f960885cd3b54c3e60467147570ec0eacc7513e85e7fbde64258c74ae3764f1
+Cinnamon plant,Cinnamon plant\raw\185.jpg,Cinnamon plant\02_185.jpg,selected,first 100 deterministic readable non-duplicate files,b518203d2431692e3eae6a5b0e52180527fc46a44a0724dddd08817d3928fa59
+Cinnamon plant,Cinnamon plant\raw\186.jpg,Cinnamon plant\02_186.jpg,selected,first 100 deterministic readable non-duplicate files,e9bc2c141fdf0ce32030804ae9fec8547accb28a4a3587798b5acd1324308c12
+Cinnamon plant,Cinnamon plant\raw\187.jpg,Cinnamon plant\02_187.jpg,selected,first 100 deterministic readable non-duplicate files,603a914d3643e6d514078a47d3f62a8d3186a50fd2a454b9a694196a1529434b
+Cinnamon plant,Cinnamon plant\raw\188.jpg,Cinnamon plant\02_188.jpg,selected,first 100 deterministic readable non-duplicate files,302083da9384c9b69ef1979acfe9cdcb9160a1ac585fbdc54f25231285ac64eb
+Cinnamon plant,Cinnamon plant\raw\189.jpg,Cinnamon plant\02_189.jpg,selected,first 100 deterministic readable non-duplicate files,9dac1b5cbaf3ad8218a0443cf9d853c3c93e9ffe184d79cdd63af51957801523
+Cinnamon plant,Cinnamon plant\raw\19.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\190.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\191.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\192.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\193.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\194.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\195.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\196.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\197.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\198.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\199.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\2.jpeg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\20.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\200.png,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\201.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\202.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\203.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\204.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\205.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\206.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\207.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\208.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\209.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\21.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\210.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\211.png,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\212.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\213.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\214.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\215.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\216.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\217.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\218.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\219.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\22.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\220.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\221.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\222.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\223.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\224.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\225.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\226.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\227.jpeg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\228.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\229.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\23.png,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\230.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\231.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\232.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\233.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\234.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\235.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\236.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\237.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\238.png,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\239.png,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\24.jpeg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\240.png,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\241.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\242.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\243.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\244.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\245.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\246.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\247.png,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\248.jpeg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\249.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\25.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\250.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\251.png,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\252.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\253.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\254.jpeg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\255.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\256.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\257.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\258.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\259.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\26.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\260.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\261.png,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\262.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\263.png,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\264.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\265.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\266.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\267.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\268.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\269.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\27.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\270.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\271.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\272.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\273.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\274.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\275.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\276.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\277.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\278.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\28.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\29.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\3.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\30.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\31.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\32.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\33.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\34.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\35.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\36.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\37.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\38.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\39.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\4.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\40.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\41.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\42.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\43.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\44.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\45.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\46.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\47.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\49.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\5.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\50.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\51.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\52.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\53.jpeg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\54.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\55.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\56.png,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\57.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\58.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\59.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\6.jpeg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\60.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\61.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\62.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\63.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\64.jpeg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\65.jpeg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\66.jpeg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\67.jpeg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\68.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\69.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\7.png,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\70.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\71.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\72.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\73.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\74.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\75.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\76.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\77.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\78.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\79.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\8.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\80.jpeg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\81.jpeg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\82.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\83.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\84.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\85.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\86.jpeg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\87.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\88.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\89.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\9.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\90.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\91.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\92.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\93.png,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\94.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\95.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\96.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\97.png,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\98.jpg,,excluded,balanced sample cap,
+Cinnamon plant,Cinnamon plant\raw\99.jpg,,excluded,balanced sample cap,
+Cloves plant,D:\Study\SEM7\DM\assg_recover\dataset\Raw\Raw\Cloves plant\raw\139.jpg,,excluded,duplicate,
+Cloves plant,D:\Study\SEM7\DM\assg_recover\dataset\Raw\Raw\Cloves plant\raw\254.jpg,,excluded,duplicate,
+Cloves plant,D:\Study\SEM7\DM\assg_recover\dataset\Raw\Raw\Cloves plant\raw\55.jpg,,excluded,duplicate,
+Cloves plant,Cloves plant\raw\1.jpg,Cloves plant\03_1.jpg,selected,first 100 deterministic readable non-duplicate files,9455b0e9b8075509e379ca3e428f4c719ad5003c1240bd61ad471c8759ac09ab
+Cloves plant,Cloves plant\raw\10.jpg,Cloves plant\03_10.jpg,selected,first 100 deterministic readable non-duplicate files,243b755a84327c44dad293e2d5ae27cf5fc0e6fd52309c5452ce686729ac280d
+Cloves plant,Cloves plant\raw\100.jpg,Cloves plant\03_100.jpg,selected,first 100 deterministic readable non-duplicate files,34864ef57173a17ce592e40551132f005c568fbe9e93e6321bf93db819ea15d9
+Cloves plant,Cloves plant\raw\101.jpg,Cloves plant\03_101.jpg,selected,first 100 deterministic readable non-duplicate files,9fd53900a89eaf3aece7ff92b5dd293a66e920be35cdc28322a8d7c079ec66fd
+Cloves plant,Cloves plant\raw\102.jpg,Cloves plant\03_102.jpg,selected,first 100 deterministic readable non-duplicate files,4cf6a73f69ebb1b32c0d46ed769a8180ec16b181769ee55e064f760950e78d91
+Cloves plant,Cloves plant\raw\103.jpg,Cloves plant\03_103.jpg,selected,first 100 deterministic readable non-duplicate files,b751a7e4c3b8e719eae6c355158360c44071382c55668f75b6d03a53d53cdadc
+Cloves plant,Cloves plant\raw\104.jpg,Cloves plant\03_104.jpg,selected,first 100 deterministic readable non-duplicate files,8527374f218cde7abb3d684a2892aa51561eecc38db9d5aa4ba3c212d8fba0b2
+Cloves plant,Cloves plant\raw\105.jpeg,Cloves plant\03_105.jpeg,selected,first 100 deterministic readable non-duplicate files,47c088403a6d15e078fce187eb53f2b6cea175d8e4792c0b8e6e95b80d79c5f9
+Cloves plant,Cloves plant\raw\106.jpg,Cloves plant\03_106.jpg,selected,first 100 deterministic readable non-duplicate files,91bf68f6d998905168eb38a6f7f7b0392310635ae09b84d52c2e6a57e4116de0
+Cloves plant,Cloves plant\raw\107.jpg,Cloves plant\03_107.jpg,selected,first 100 deterministic readable non-duplicate files,a6a7dab94f2927c58bf87792ea94a0c64930a3f6c9975c6ffd0b086f5c5f5574
+Cloves plant,Cloves plant\raw\108.jpg,Cloves plant\03_108.jpg,selected,first 100 deterministic readable non-duplicate files,507dc73b17b0401c97cd21f2002eeaa58fedfced9dc28554fc92bc672f41cc19
+Cloves plant,Cloves plant\raw\109.jpg,Cloves plant\03_109.jpg,selected,first 100 deterministic readable non-duplicate files,b1b92b5c90e125c4d72a20a68ac021e8ba2298c4b0e411c92186dc71e058ba2e
+Cloves plant,Cloves plant\raw\11.jpg,Cloves plant\03_11.jpg,selected,first 100 deterministic readable non-duplicate files,0bb55c31897ffdb2c372a4cfaeac9cc52d8236a5a3419c4ade0edb25485b2df1
+Cloves plant,Cloves plant\raw\110.jpg,Cloves plant\03_110.jpg,selected,first 100 deterministic readable non-duplicate files,59b06091cecf7ba1e75912c72af96d13d362d68181c32d6850a824a2b13e450d
+Cloves plant,Cloves plant\raw\111.jpg,Cloves plant\03_111.jpg,selected,first 100 deterministic readable non-duplicate files,cc1b094c87cf5ed0640f59f20fbef0576cc21378920f42cfa6c2ce53225c5ab1
+Cloves plant,Cloves plant\raw\112.png,Cloves plant\03_112.png,selected,first 100 deterministic readable non-duplicate files,ef7257217b066a34d13cfa0d253fdd761a0205521230cf25779d3ecf0fabea4e
+Cloves plant,Cloves plant\raw\113.jpg,Cloves plant\03_113.jpg,selected,first 100 deterministic readable non-duplicate files,84941c9c88df445c9024ffe173cf4e04c57726e1cb74ea52d2503deea3b3a8fc
+Cloves plant,Cloves plant\raw\114.png,Cloves plant\03_114.png,selected,first 100 deterministic readable non-duplicate files,ce04a51030c91d22fb6d6637c0b4141b8c80bff37ff614185bcf81c52d35b57e
+Cloves plant,Cloves plant\raw\115.png,Cloves plant\03_115.png,selected,first 100 deterministic readable non-duplicate files,50e177754ec6a88916b7caf7d0cabef10abd0d26dbd23fedaf08d0c10e1aec7a
+Cloves plant,Cloves plant\raw\116.png,Cloves plant\03_116.png,selected,first 100 deterministic readable non-duplicate files,300c5e2f330d47b9236913891145875cab1b414db35b09e704168b4556e753bb
+Cloves plant,Cloves plant\raw\117.png,Cloves plant\03_117.png,selected,first 100 deterministic readable non-duplicate files,208a31837bca3ee4118cec64fcb9349dc1be42fff5f8b8cdb8dad2e6a298ff48
+Cloves plant,Cloves plant\raw\118.jpg,Cloves plant\03_118.jpg,selected,first 100 deterministic readable non-duplicate files,fdcea64c6ae24d3ac9e5978bf6c5b972b5b12c8b03d19298c36b1e4b9b5b9b0a
+Cloves plant,Cloves plant\raw\119.jpg,Cloves plant\03_119.jpg,selected,first 100 deterministic readable non-duplicate files,92d846d76bfae94873bee9375b611d6282adc139f611195aac7fd892b8183bd1
+Cloves plant,Cloves plant\raw\12.jpg,Cloves plant\03_12.jpg,selected,first 100 deterministic readable non-duplicate files,922c744ecb084f34a75a62639bb84d7c08bffb20091392f596b2978f604d8d83
+Cloves plant,Cloves plant\raw\120.jpg,Cloves plant\03_120.jpg,selected,first 100 deterministic readable non-duplicate files,b8c533f1da83f3730551829d39ec74b1d4a696d0662ba5ec93c37c1adecda9a0
+Cloves plant,Cloves plant\raw\121.jpg,Cloves plant\03_121.jpg,selected,first 100 deterministic readable non-duplicate files,470e74182e04c9a343fb2b2ffc1dee20dd7c613cdfb9c7423d505d1cab8c2794
+Cloves plant,Cloves plant\raw\122.jpg,Cloves plant\03_122.jpg,selected,first 100 deterministic readable non-duplicate files,7e78d4b90346299b4e7cdb4e5513399e0da38c982803e3bd46e68da8bc18f483
+Cloves plant,Cloves plant\raw\123.jpg,Cloves plant\03_123.jpg,selected,first 100 deterministic readable non-duplicate files,5d31559770572c8fc59d2040d4b4db4697b64dae4a50530483ee2505427a4737
+Cloves plant,Cloves plant\raw\124.jpeg,Cloves plant\03_124.jpeg,selected,first 100 deterministic readable non-duplicate files,b6acc95a0da1af7c8e874c62fed62fc4d582ff586b0e613397486eb76f62cedd
+Cloves plant,Cloves plant\raw\125.jpg,Cloves plant\03_125.jpg,selected,first 100 deterministic readable non-duplicate files,40b0c94c1db745ec74489b4507875672a6e959d1bc620ed160af4a47e12e7d9c
+Cloves plant,Cloves plant\raw\126.jpg,Cloves plant\03_126.jpg,selected,first 100 deterministic readable non-duplicate files,8bfe2f595d4d9637e55743d036c1e169a9beed710650b700cbeb0f563c080837
+Cloves plant,Cloves plant\raw\127.jpg,Cloves plant\03_127.jpg,selected,first 100 deterministic readable non-duplicate files,2be6df81c98aafe1723f711d0016ac5cdd804b5ee78ffd94bfacd5955b685329
+Cloves plant,Cloves plant\raw\128.jpg,Cloves plant\03_128.jpg,selected,first 100 deterministic readable non-duplicate files,a4d026e4bdc58bda704fb2ef103273de30f39c2cb999ec685f99aea2a3f583f5
+Cloves plant,Cloves plant\raw\129.jpg,Cloves plant\03_129.jpg,selected,first 100 deterministic readable non-duplicate files,a791b2a459d05d5208efc62179dd27013c2f28ffbeaa50d05db797dc4b36fb1c
+Cloves plant,Cloves plant\raw\13.png,Cloves plant\03_13.png,selected,first 100 deterministic readable non-duplicate files,de2d1938ac40e3ae12a08c6704c79faafd809074b3b5faff479cbcb7fcc33013
+Cloves plant,Cloves plant\raw\130.jpg,Cloves plant\03_130.jpg,selected,first 100 deterministic readable non-duplicate files,8c5f593466d7260eee82922395b884df1aca3c0a23ec9f20c4a9b5caae331368
+Cloves plant,Cloves plant\raw\131.jpg,Cloves plant\03_131.jpg,selected,first 100 deterministic readable non-duplicate files,39692241f9b9484ff0dc910184d144a6f08de722107213cb767b61e3da12b78f
+Cloves plant,Cloves plant\raw\132.jpg,Cloves plant\03_132.jpg,selected,first 100 deterministic readable non-duplicate files,20f39eab9f0dd28db3b4237a1a20137dad54cd12b574c1a4d3dcf711438cbc99
+Cloves plant,Cloves plant\raw\133.jpg,Cloves plant\03_133.jpg,selected,first 100 deterministic readable non-duplicate files,65803536abef2b8ba3917226155da455bf73c0a9c8ba22300e96b1e7f590b410
+Cloves plant,Cloves plant\raw\134.jpg,Cloves plant\03_134.jpg,selected,first 100 deterministic readable non-duplicate files,9b6f9919aae61be8bf2463fcc62c5614e8707e415074c80097e8dbe6c6638c83
+Cloves plant,Cloves plant\raw\135.jpg,Cloves plant\03_135.jpg,selected,first 100 deterministic readable non-duplicate files,9d8c5c72b205ec53879e5091743189b23ea10396151bd89f1c5646f32cfd8af8
+Cloves plant,Cloves plant\raw\136.jpeg,Cloves plant\03_136.jpeg,selected,first 100 deterministic readable non-duplicate files,d6c107515b3b8a38a8a0afe0cd5cb8823a54427cb972e5a2787a4f7fdfb512dd
+Cloves plant,Cloves plant\raw\137.jpg,Cloves plant\03_137.jpg,selected,first 100 deterministic readable non-duplicate files,5e6b944c9f349fac808e820ef1dd8c143229435b28a54e13c49b6ba4a53e73b5
+Cloves plant,Cloves plant\raw\138.jpg,Cloves plant\03_138.jpg,selected,first 100 deterministic readable non-duplicate files,63d79092a518d7156f87d6766e39f4e52ff54eb743e8984b396f0c544cacbdf9
+Cloves plant,Cloves plant\raw\14.jpg,Cloves plant\03_14.jpg,selected,first 100 deterministic readable non-duplicate files,e3ae4a96bc3db2329f269d5f0a607bc758a1ad44c843ef3272397678a6b1d7d0
+Cloves plant,Cloves plant\raw\140.jpg,Cloves plant\03_140.jpg,selected,first 100 deterministic readable non-duplicate files,647d836d790697b5f1b31dcd0641a6c36ba13120cd373dcdd1def189e58e4497
+Cloves plant,Cloves plant\raw\141.png,Cloves plant\03_141.png,selected,first 100 deterministic readable non-duplicate files,52f8581da09db69c8b1fc02be63114288190918dba1d4d20e0390016fcdbf5c9
+Cloves plant,Cloves plant\raw\142.jpg,Cloves plant\03_142.jpg,selected,first 100 deterministic readable non-duplicate files,aa22d4bcbca9618456c927876421c0d9e937d0e9b64ee82b67826cf5f9c001db
+Cloves plant,Cloves plant\raw\143.jpg,Cloves plant\03_143.jpg,selected,first 100 deterministic readable non-duplicate files,36cd8a8e18c75b1798602899cf677906ab1c46faa741e0d62461005db686d791
+Cloves plant,Cloves plant\raw\144.jpg,Cloves plant\03_144.jpg,selected,first 100 deterministic readable non-duplicate files,a80d4167d4abc974104ce773aa409e27a7ba58f82164c8e1fe52a0bf793d610b
+Cloves plant,Cloves plant\raw\145.jpg,Cloves plant\03_145.jpg,selected,first 100 deterministic readable non-duplicate files,83c98c7a26fe5070ce1a64f923d5eb69d5d00c892221fcb2d87770691427e65e
+Cloves plant,Cloves plant\raw\146.jpg,Cloves plant\03_146.jpg,selected,first 100 deterministic readable non-duplicate files,fea6604a3ad47e838ca17d2ef11177a7d7a20fabb8393e0e7feafb9edf45c297
+Cloves plant,Cloves plant\raw\147.jpg,Cloves plant\03_147.jpg,selected,first 100 deterministic readable non-duplicate files,6b905bd090713ec682d7a28e31eb33d270787e96f7c27b91124d563d23a81104
+Cloves plant,Cloves plant\raw\148.jpg,Cloves plant\03_148.jpg,selected,first 100 deterministic readable non-duplicate files,f0ef7f5d7b5fc30882efadad353d4326f1da6f74ba1ab611b69e6c87b5859d3b
+Cloves plant,Cloves plant\raw\149.jpg,Cloves plant\03_149.jpg,selected,first 100 deterministic readable non-duplicate files,b7425185f1cd0d64bab42b746673e0166e2cbd29483043fba43ff35e9070e01b
+Cloves plant,Cloves plant\raw\15.jpg,Cloves plant\03_15.jpg,selected,first 100 deterministic readable non-duplicate files,c776f5c4b480069bf2edcbdd098f8c5075744867544ebaca815db4690808e4c6
+Cloves plant,Cloves plant\raw\150.jpg,Cloves plant\03_150.jpg,selected,first 100 deterministic readable non-duplicate files,658402af5041504c398e48344a480edfcf90096920f1f3ba3af1692683d3981a
+Cloves plant,Cloves plant\raw\151.jpg,Cloves plant\03_151.jpg,selected,first 100 deterministic readable non-duplicate files,342aace7dbdc4aa0f1eeb4ffb39658f59fd330a04b22df1287fc7ad8e212133d
+Cloves plant,Cloves plant\raw\152.jpg,Cloves plant\03_152.jpg,selected,first 100 deterministic readable non-duplicate files,8848258a37e30c023974d70285380ac8424ea882ef3545fec8d542d30287ccf6
+Cloves plant,Cloves plant\raw\153.jpg,Cloves plant\03_153.jpg,selected,first 100 deterministic readable non-duplicate files,f65dc5eb451e09b3d770d45e4fb027e9d3739c37f34995ef47165221a4a28811
+Cloves plant,Cloves plant\raw\154.jpg,Cloves plant\03_154.jpg,selected,first 100 deterministic readable non-duplicate files,3d2a8a2ae93ac2bfa245825bc2cf31b5fb211c2c28f8bd2133aa354295ad81cb
+Cloves plant,Cloves plant\raw\155.jpg,Cloves plant\03_155.jpg,selected,first 100 deterministic readable non-duplicate files,a225b280fcd2760d2a18834b3cb0e6dddf5a95983775b76a04089649581c65a7
+Cloves plant,Cloves plant\raw\156.jpg,Cloves plant\03_156.jpg,selected,first 100 deterministic readable non-duplicate files,ad54f03247db88c3b5c322c153b0ee2157d5123e1d90f92036e55b2d8b7974c2
+Cloves plant,Cloves plant\raw\157.jpg,Cloves plant\03_157.jpg,selected,first 100 deterministic readable non-duplicate files,c479ac0fecbe48b2797eca46b67b4014171424daa67ab0c2e79cf53a4c2216fe
+Cloves plant,Cloves plant\raw\158.jpg,Cloves plant\03_158.jpg,selected,first 100 deterministic readable non-duplicate files,4218f1faa7fa09ad85ad63a88d56477ad8bfcb6ef44a1cb713c1e3379ecb1ad2
+Cloves plant,Cloves plant\raw\159.jpeg,Cloves plant\03_159.jpeg,selected,first 100 deterministic readable non-duplicate files,1432884f2d6c33b2b5b7dd20822ba7b8ab753bc6c771737fc78069a18f4e0b1e
+Cloves plant,Cloves plant\raw\16.jpg,Cloves plant\03_16.jpg,selected,first 100 deterministic readable non-duplicate files,657c8e9823a3b83ea15dfdaca5db948dc278cdd3473d340ca55f8d778c92a4cc
+Cloves plant,Cloves plant\raw\160.jpg,Cloves plant\03_160.jpg,selected,first 100 deterministic readable non-duplicate files,27890ff02ee9ad68155b2f246a6b313c4cb467c5a55b92cefdf87c6d86faadd0
+Cloves plant,Cloves plant\raw\161.jpg,Cloves plant\03_161.jpg,selected,first 100 deterministic readable non-duplicate files,98b52a6e4abaa25c93fb856bfd758bd9c89cfec73b496c104bafcbc9411b1afc
+Cloves plant,Cloves plant\raw\162.jpg,Cloves plant\03_162.jpg,selected,first 100 deterministic readable non-duplicate files,d689954f9a555f70e738277d27067712adf509c79d8ee872f7d3c143f3499c07
+Cloves plant,Cloves plant\raw\163.jpg,Cloves plant\03_163.jpg,selected,first 100 deterministic readable non-duplicate files,2f11ab01452e04840c591db9f67f00b5b7d4c9d519070a6b5ec3fdf03c4b31b3
+Cloves plant,Cloves plant\raw\164.jpeg,Cloves plant\03_164.jpeg,selected,first 100 deterministic readable non-duplicate files,283a7a6c21fa0f3430f93ed3eb6a7ec2e550f1418b42274b17a5cf5d73af82bd
+Cloves plant,Cloves plant\raw\165.jpg,Cloves plant\03_165.jpg,selected,first 100 deterministic readable non-duplicate files,407685726388e4397acb21150cae0b4c4d891f04c887380c8792f34384e22686
+Cloves plant,Cloves plant\raw\166.jpg,Cloves plant\03_166.jpg,selected,first 100 deterministic readable non-duplicate files,15d527dbc4fc05c9ee030e223ee3ee30e2fccb2638c5f6e3691688a230307066
+Cloves plant,Cloves plant\raw\167.jpg,Cloves plant\03_167.jpg,selected,first 100 deterministic readable non-duplicate files,00430a55c86346a5e82ba59377b175c9192aa6cc2d5482368d954246805a61e7
+Cloves plant,Cloves plant\raw\168.jpg,Cloves plant\03_168.jpg,selected,first 100 deterministic readable non-duplicate files,c61bc09654b34ca5128f360cd56512ba1d4e3ddd53357a019082ef7c24f3d431
+Cloves plant,Cloves plant\raw\169.jpg,Cloves plant\03_169.jpg,selected,first 100 deterministic readable non-duplicate files,7d5f4ecde06eb9bafcc4580d04b770bd9a6c3c4ae40ea7f52f3ec0d9aba8c199
+Cloves plant,Cloves plant\raw\17.jpg,Cloves plant\03_17.jpg,selected,first 100 deterministic readable non-duplicate files,cdf5883e7bc1cbdfe855dc31da834183eef754e55ec1b5e7a8ad752ddf9da871
+Cloves plant,Cloves plant\raw\170.jpg,Cloves plant\03_170.jpg,selected,first 100 deterministic readable non-duplicate files,347dd9314fd1ddebd797b40bec1e4bfe4e05c3351f94461ce0c6f2fc583aaca0
+Cloves plant,Cloves plant\raw\171.jpg,Cloves plant\03_171.jpg,selected,first 100 deterministic readable non-duplicate files,65dd5224db106850ca20839a8dbc2ad55102b631f28b51243d4bfb9efa4baee9
+Cloves plant,Cloves plant\raw\172.jpg,Cloves plant\03_172.jpg,selected,first 100 deterministic readable non-duplicate files,9eb8a1d9471c17b03d05d2ee6cb602cce1e61b87989c3b01eda472176b4d60ea
+Cloves plant,Cloves plant\raw\173.jpeg,Cloves plant\03_173.jpeg,selected,first 100 deterministic readable non-duplicate files,be2b88ee5fb8815b78147adb585d734fceafa7d7e0de2ad5d13474f8aaa0b921
+Cloves plant,Cloves plant\raw\174.jpg,Cloves plant\03_174.jpg,selected,first 100 deterministic readable non-duplicate files,0a8040784278f89975b8b432513cab764c4ec7666905e44414b8d50162180539
+Cloves plant,Cloves plant\raw\175.png,Cloves plant\03_175.png,selected,first 100 deterministic readable non-duplicate files,1c12b67ef5fbde695936eeccde1937025e785ceb5d5287ab444fb82d6ef1a1ef
+Cloves plant,Cloves plant\raw\176.png,Cloves plant\03_176.png,selected,first 100 deterministic readable non-duplicate files,98ff26b8eab02cc6bc298ac6da207d4622b77e3427037bd1d60cbecb6d880d9a
+Cloves plant,Cloves plant\raw\177.jpg,Cloves plant\03_177.jpg,selected,first 100 deterministic readable non-duplicate files,f02948c6396338af822d51f8baddbbc4d7413723c10c99d6ac9a6d7f7a48f7d4
+Cloves plant,Cloves plant\raw\178.jpg,Cloves plant\03_178.jpg,selected,first 100 deterministic readable non-duplicate files,c4ff58cc59214dbc5b0bc911cd677b8eae75161dac1c1811035d707e3f19e4cc
+Cloves plant,Cloves plant\raw\179.jpg,Cloves plant\03_179.jpg,selected,first 100 deterministic readable non-duplicate files,315755ed9c361b9e006d8c0a9b120d8154a2c6fe7a05cad9e7a1d5029df25f25
+Cloves plant,Cloves plant\raw\18.jpg,Cloves plant\03_18.jpg,selected,first 100 deterministic readable non-duplicate files,30368297eb261e480df28ea6ba645ce62cfb6cb94c49c387166b5fc02515c03f
+Cloves plant,Cloves plant\raw\180.jpg,Cloves plant\03_180.jpg,selected,first 100 deterministic readable non-duplicate files,315c817af42061add11ccf8b5daad55946827111303267081f20e8ba4228adf6
+Cloves plant,Cloves plant\raw\181.jpg,Cloves plant\03_181.jpg,selected,first 100 deterministic readable non-duplicate files,854720747bb4f7dd5f618408c909a50d8ea58f4966ab0dbddc66e9607b682f0a
+Cloves plant,Cloves plant\raw\182.jpg,Cloves plant\03_182.jpg,selected,first 100 deterministic readable non-duplicate files,c7f318f6b00dbc119b13ca00546208853df46f36bda8ad11c62e9d27ed004189
+Cloves plant,Cloves plant\raw\183.jpg,Cloves plant\03_183.jpg,selected,first 100 deterministic readable non-duplicate files,b289e89a490aba841868cd296489565c5a9772887a38515b65591d65087e6ad9
+Cloves plant,Cloves plant\raw\184.jpg,Cloves plant\03_184.jpg,selected,first 100 deterministic readable non-duplicate files,42019a83c5c09323bfd458a218c22f06fe4b95f03e1368110e59bad5fd6c43ea
+Cloves plant,Cloves plant\raw\185.png,Cloves plant\03_185.png,selected,first 100 deterministic readable non-duplicate files,bab834964ba0fec98d062566661620d3ea85f8b090b2071d64c404dd23d90724
+Cloves plant,Cloves plant\raw\186.jpg,Cloves plant\03_186.jpg,selected,first 100 deterministic readable non-duplicate files,b48c515db4747e7b657e196cfab22325e28a0d6bcdf91dea1fd2ccd10a261b07
+Cloves plant,Cloves plant\raw\187.jpg,Cloves plant\03_187.jpg,selected,first 100 deterministic readable non-duplicate files,be041ad618ed510eae129b99be8082a8489e8debfac90b602bcc053d6265b63c
+Cloves plant,Cloves plant\raw\188.jpg,Cloves plant\03_188.jpg,selected,first 100 deterministic readable non-duplicate files,ad81645ab8aa981d3d19c51b14573c2b159b01179bb13fd2e2dfdfc60e21c69e
+Cloves plant,Cloves plant\raw\189.png,Cloves plant\03_189.png,selected,first 100 deterministic readable non-duplicate files,f366dbf622688a88201709cba5da3ff022fe2d1e000a1aea571962a30d9ed61d
+Cloves plant,Cloves plant\raw\19.jpg,Cloves plant\03_19.jpg,selected,first 100 deterministic readable non-duplicate files,cb04cac7f7886634aa164f71847816b23d4bd7bc7f460693aa3422968c48854b
+Cloves plant,Cloves plant\raw\190.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\191.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\192.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\193.jpeg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\194.png,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\195.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\196.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\197.gif,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\198.png,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\199.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\2.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\20.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\200.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\201.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\202.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\203.jpeg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\204.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\205.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\206.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\207.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\208.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\209.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\21.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\210.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\211.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\212.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\213.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\214.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\215.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\216.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\217.jpeg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\218.jpeg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\219.jpeg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\22.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\220.jpeg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\221.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\222.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\223.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\224.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\225.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\226.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\227.png,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\228.png,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\229.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\23.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\230.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\231.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\232.png,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\233.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\234.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\235.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\236.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\237.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\238.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\239.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\24.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\240.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\241.png,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\242.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\243.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\244.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\245.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\246.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\247.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\248.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\249.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\25.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\250.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\251.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\252.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\253.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\255.png,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\256.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\257.jpeg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\26.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\27.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\28.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\29.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\3.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\30.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\31.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\32.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\33.jpeg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\34.jpeg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\35.jpeg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\36.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\37.jpeg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\38.jpeg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\39.jpeg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\4.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\40.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\41.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\42.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\43.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\44.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\45.png,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\46.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\47.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\48.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\49.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\5.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\50.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\51.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\52.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\53.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\54.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\56.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\57.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\58.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\59.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\6.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\60.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\61.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\62.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\63.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\64.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\65.png,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\66.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\67.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\68.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\69.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\7.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\70.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\71.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\72.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\73.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\74.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\75.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\76.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\77.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\78.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\79.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\8.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\80.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\81.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\82.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\83.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\84.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\85.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\86.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\87.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\88.jpeg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\89.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\9.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\90.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\91.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\92.png,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\93.jpeg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\94.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\95.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\96.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\97.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\98.jpg,,excluded,balanced sample cap,
+Cloves plant,Cloves plant\raw\99.jpg,,excluded,balanced sample cap,
+Turmeric plant,D:\Study\SEM7\DM\assg_recover\dataset\Raw\Raw\Turmeric plant\raw\165.jpg,,excluded,duplicate,
+Turmeric plant,D:\Study\SEM7\DM\assg_recover\dataset\Raw\Raw\Turmeric plant\raw\224.jpeg,,excluded,duplicate,
+Turmeric plant,D:\Study\SEM7\DM\assg_recover\dataset\Raw\Raw\Turmeric plant\raw\38.jpg,,excluded,duplicate,
+Turmeric plant,Turmeric plant\raw\1.jpg,Turmeric plant\04_1.jpg,selected,first 100 deterministic readable non-duplicate files,2f3552f5a335635ab7203686ba97e4a4f537870bfed3f9a55323981ca54fc3eb
+Turmeric plant,Turmeric plant\raw\10.jpg,Turmeric plant\04_10.jpg,selected,first 100 deterministic readable non-duplicate files,a870dfcf194cb623b52bb4c93cdcddfce0c0e0189e0b18c4e5db57ae98a7b3db
+Turmeric plant,Turmeric plant\raw\100.jpeg,Turmeric plant\04_100.jpeg,selected,first 100 deterministic readable non-duplicate files,9a22bc6b5d7e2f9c2579cfbb0f99cac122343527b72a726d6eeff7979b5e01d4
+Turmeric plant,Turmeric plant\raw\101.jpg,Turmeric plant\04_101.jpg,selected,first 100 deterministic readable non-duplicate files,47c2a4e56354a8f6653ed1939456a17ab9d92e02b00423447bdf0cf3a01d971a
+Turmeric plant,Turmeric plant\raw\102.jpg,Turmeric plant\04_102.jpg,selected,first 100 deterministic readable non-duplicate files,68199740d92a5d32a47866aa09fd632fbf1493f9a44c33bf2840c5cc08f3055f
+Turmeric plant,Turmeric plant\raw\103.jpg,Turmeric plant\04_103.jpg,selected,first 100 deterministic readable non-duplicate files,bddf62dfa92e895044f0d9b404ff4ceb37fa830922101501f3f58f05ea0d828e
+Turmeric plant,Turmeric plant\raw\104.png,Turmeric plant\04_104.png,selected,first 100 deterministic readable non-duplicate files,3fb57dd77a52a1d4d226859ebb019fd226578910b6a1f776ea183bcf11acff67
+Turmeric plant,Turmeric plant\raw\105.jpg,Turmeric plant\04_105.jpg,selected,first 100 deterministic readable non-duplicate files,1180e107fa96af1f00effd220dccbdb607d24aecfaf51a9e6ad0a58c7c508aea
+Turmeric plant,Turmeric plant\raw\106.jpg,Turmeric plant\04_106.jpg,selected,first 100 deterministic readable non-duplicate files,92b4f52c1edb435508f8055fc57f4107644e8adcd49703065e82d3eeb3e35f93
+Turmeric plant,Turmeric plant\raw\107.jpg,Turmeric plant\04_107.jpg,selected,first 100 deterministic readable non-duplicate files,5c0a63c66cd506d9d80254ba6545b1c6d80db7e275be8f1b935f5d8484ae31dc
+Turmeric plant,Turmeric plant\raw\108.jpg,Turmeric plant\04_108.jpg,selected,first 100 deterministic readable non-duplicate files,68c24ff0747ef113fe0dbd50546bb6334db93894a71d474f445f39d63e8457fb
+Turmeric plant,Turmeric plant\raw\109.jpg,Turmeric plant\04_109.jpg,selected,first 100 deterministic readable non-duplicate files,5e8f77285ab73501df7ebf714672cc4dc3a23a4ff9111444789ca3eb2bee59e0
+Turmeric plant,Turmeric plant\raw\11.jpg,Turmeric plant\04_11.jpg,selected,first 100 deterministic readable non-duplicate files,3322a2654d1bc384801eed1423a6f3b43f2ae0f286ff780f6774258f8f8aea42
+Turmeric plant,Turmeric plant\raw\110.jpg,Turmeric plant\04_110.jpg,selected,first 100 deterministic readable non-duplicate files,e3b1babb9059eeb8e4e253b6e421401bf8251a1030a1f5b45bc7dfd183459515
+Turmeric plant,Turmeric plant\raw\111.jpg,Turmeric plant\04_111.jpg,selected,first 100 deterministic readable non-duplicate files,e2af8a6a146a3365c9afad20fa8f376772787c9f466b2d75c27aafb2f20812a1
+Turmeric plant,Turmeric plant\raw\112.jpg,Turmeric plant\04_112.jpg,selected,first 100 deterministic readable non-duplicate files,9f829706a43bad9be888cdc9b627cf283a0770b35a5edc9c782ec98db6538c3f
+Turmeric plant,Turmeric plant\raw\113.png,Turmeric plant\04_113.png,selected,first 100 deterministic readable non-duplicate files,6d71ecb5c3c259a2bdec7010ad211c31988070fac61306c36a16cd734fc0a021
+Turmeric plant,Turmeric plant\raw\114.jpg,Turmeric plant\04_114.jpg,selected,first 100 deterministic readable non-duplicate files,d1a419f330ee63dd5e4bf5c327c1122a38ed9b3e931627f093c7678070b88d0a
+Turmeric plant,Turmeric plant\raw\115.jpg,Turmeric plant\04_115.jpg,selected,first 100 deterministic readable non-duplicate files,6c927a02a542a3e4c088808280b197ba24f11b66f5bbf0422af6ca5c5f387611
+Turmeric plant,Turmeric plant\raw\116.jpg,Turmeric plant\04_116.jpg,selected,first 100 deterministic readable non-duplicate files,c46c8cbe3daa9d0c159ac4f8b337445758cf9825c3cea7ea51d1d4ad3febbad6
+Turmeric plant,Turmeric plant\raw\117.jpg,Turmeric plant\04_117.jpg,selected,first 100 deterministic readable non-duplicate files,1bfda708b103e642b752df96a6e38c20e87afa030398074b8063a4f030dd5d0c
+Turmeric plant,Turmeric plant\raw\118.jpg,Turmeric plant\04_118.jpg,selected,first 100 deterministic readable non-duplicate files,ff6e61f1984e5869f72216a808a23774d50e27b1322cdb5774bbd5a58cc39606
+Turmeric plant,Turmeric plant\raw\119.jpg,Turmeric plant\04_119.jpg,selected,first 100 deterministic readable non-duplicate files,92386c1088c9c52d8f3e82f8d355c6734f968cd9b93b50beef7965c110ca7ac9
+Turmeric plant,Turmeric plant\raw\12.jpg,Turmeric plant\04_12.jpg,selected,first 100 deterministic readable non-duplicate files,87465d13e3149864a6c221452ec345eef57ff5e46f314db19fa0cc849b9e485d
+Turmeric plant,Turmeric plant\raw\120.png,Turmeric plant\04_120.png,selected,first 100 deterministic readable non-duplicate files,b7aae715c2a264308f14780f46e4468b17fe2ce7908d87b9491b89387948a5f8
+Turmeric plant,Turmeric plant\raw\121.jpg,Turmeric plant\04_121.jpg,selected,first 100 deterministic readable non-duplicate files,bd0a1c0a02b25fb22955660e027e2a87dca2013845618461a33fcdcd85a6398d
+Turmeric plant,Turmeric plant\raw\122.jpg,Turmeric plant\04_122.jpg,selected,first 100 deterministic readable non-duplicate files,3c4d8e9295bda2076272385a04def4d2e84f383fb7c9db2a8b5d08288bf87f3d
+Turmeric plant,Turmeric plant\raw\123.jpg,Turmeric plant\04_123.jpg,selected,first 100 deterministic readable non-duplicate files,5b6464e31d20e39eff30e87d16980b8744bb3f05e66dc1919e877bda502abf8e
+Turmeric plant,Turmeric plant\raw\124.jpg,Turmeric plant\04_124.jpg,selected,first 100 deterministic readable non-duplicate files,cfb392f809b8546ed2c215eb4f4b6e7999261ceea9de43e331f3292d5f30713c
+Turmeric plant,Turmeric plant\raw\125.jpg,Turmeric plant\04_125.jpg,selected,first 100 deterministic readable non-duplicate files,dd5773b48ea8c9c52378f3d1650d74183b14c7c59442b729e8f6f0f69ac3a9ac
+Turmeric plant,Turmeric plant\raw\126.jpg,Turmeric plant\04_126.jpg,selected,first 100 deterministic readable non-duplicate files,461b82eb3d0c16ff16065ece58b1ba2d38a9b3d820a46134b79d8787628d0d13
+Turmeric plant,Turmeric plant\raw\127.jpg,Turmeric plant\04_127.jpg,selected,first 100 deterministic readable non-duplicate files,aef7dee87d7c51fe865463211c76f2472c12bcccd66528a55a918fac2e0c4915
+Turmeric plant,Turmeric plant\raw\128.jpg,Turmeric plant\04_128.jpg,selected,first 100 deterministic readable non-duplicate files,1c7b7eaa6c9a897797b194502af23a9f78b8b0dab7bdc9312d4355cb8fde7d34
+Turmeric plant,Turmeric plant\raw\129.jpg,Turmeric plant\04_129.jpg,selected,first 100 deterministic readable non-duplicate files,945891deb6b241aeae673b448e3e60dc371dbe7e9798ccef3588cf2c6f9645ea
+Turmeric plant,Turmeric plant\raw\13.jpg,Turmeric plant\04_13.jpg,selected,first 100 deterministic readable non-duplicate files,146d2122306c821a448e2b18afb65f931097cc3215762eb8a75ba338c5a2971c
+Turmeric plant,Turmeric plant\raw\130.jpg,Turmeric plant\04_130.jpg,selected,first 100 deterministic readable non-duplicate files,325953d64562d4a714853a1d85ce8a395820feb6b653a8c0ec4da06b0644c67c
+Turmeric plant,Turmeric plant\raw\131.jpg,Turmeric plant\04_131.jpg,selected,first 100 deterministic readable non-duplicate files,4b6e1ce6b1ee01ed401aea7409ac0cad6cf5e3255842cf1fdaed78569abd500c
+Turmeric plant,Turmeric plant\raw\132.jpg,Turmeric plant\04_132.jpg,selected,first 100 deterministic readable non-duplicate files,e105a7cf801f92cc2058f46863319a66168c88a2f194f1c47c3aa3f6c8bbff4f
+Turmeric plant,Turmeric plant\raw\133.jpg,Turmeric plant\04_133.jpg,selected,first 100 deterministic readable non-duplicate files,dd07a70d0b9273193c3233517334d4a4225f8675e0d1251aa9c2fccc062afe2b
+Turmeric plant,Turmeric plant\raw\134.jpg,Turmeric plant\04_134.jpg,selected,first 100 deterministic readable non-duplicate files,79bc0d430d85b4468d37724a4b620d9d090b975615dbf83712d9dc8288a6b066
+Turmeric plant,Turmeric plant\raw\135.jpg,Turmeric plant\04_135.jpg,selected,first 100 deterministic readable non-duplicate files,45d07807e52d9ec0781c770199c0d6033f143d3c2e9f368fee6b4f9c75971ec1
+Turmeric plant,Turmeric plant\raw\136.jpg,Turmeric plant\04_136.jpg,selected,first 100 deterministic readable non-duplicate files,baec9586de039503d60e6d8acac837a292df12b638974bb1410f79162c17d46b
+Turmeric plant,Turmeric plant\raw\137.jpg,Turmeric plant\04_137.jpg,selected,first 100 deterministic readable non-duplicate files,f6e0eb02bb140192370941efec56a42abe70166856fccdc58d2b6f6d8d2be15a
+Turmeric plant,Turmeric plant\raw\138.jpg,Turmeric plant\04_138.jpg,selected,first 100 deterministic readable non-duplicate files,f6bac98d20f3590bfdae21db343221a64dcf777e745ef74d9090d6b06768ed83
+Turmeric plant,Turmeric plant\raw\139.jpg,Turmeric plant\04_139.jpg,selected,first 100 deterministic readable non-duplicate files,b8ecd6e250c4b00f47bd314173f422e10e99a4b83c62b2566c1e49176f685825
+Turmeric plant,Turmeric plant\raw\14.jpeg,Turmeric plant\04_14.jpeg,selected,first 100 deterministic readable non-duplicate files,0533d76be09d597408e85fc91f30e48303995a55725aad2802f8c906b57effe9
+Turmeric plant,Turmeric plant\raw\140.jpg,Turmeric plant\04_140.jpg,selected,first 100 deterministic readable non-duplicate files,e21f4d3fc4a7f6cf4d440275f274a619cffe24df5fdb669bbd5ae7c5e89f82f8
+Turmeric plant,Turmeric plant\raw\141.jpg,Turmeric plant\04_141.jpg,selected,first 100 deterministic readable non-duplicate files,c85f502df26118ca7b5f67c646c867bec5502ef2051103c72635ce763b3d3b55
+Turmeric plant,Turmeric plant\raw\142.jpg,Turmeric plant\04_142.jpg,selected,first 100 deterministic readable non-duplicate files,9a7972c5dc23b6391b7651d294431fed945fe20486960161e91dcb79eb7e53d5
+Turmeric plant,Turmeric plant\raw\143.jpg,Turmeric plant\04_143.jpg,selected,first 100 deterministic readable non-duplicate files,e317e817fdffbbb77022087228f485db6a58c78c19f40eef5a84a3d92a4723a0
+Turmeric plant,Turmeric plant\raw\144.jpg,Turmeric plant\04_144.jpg,selected,first 100 deterministic readable non-duplicate files,3c897b495c506002e6898e1937629b2ca74c275514943e978aab20d1fa84227e
+Turmeric plant,Turmeric plant\raw\145.jpg,Turmeric plant\04_145.jpg,selected,first 100 deterministic readable non-duplicate files,3f5ee9957623e8291bbb35de9cd397152bfa06be43b8f7f797209f85b9fe8343
+Turmeric plant,Turmeric plant\raw\146.png,Turmeric plant\04_146.png,selected,first 100 deterministic readable non-duplicate files,102f1a31848e942596ba96f48c6b9a6bfc1a33f3a1fb62681fb4a2f24db2d8ee
+Turmeric plant,Turmeric plant\raw\147.jpg,Turmeric plant\04_147.jpg,selected,first 100 deterministic readable non-duplicate files,b88b0542f6a60b5b300523d17a0a97e68b1b38c933740c5d6b2d673d587b8191
+Turmeric plant,Turmeric plant\raw\148.jpg,Turmeric plant\04_148.jpg,selected,first 100 deterministic readable non-duplicate files,baa5e8c7fb4372e188ff3d42a38352fb1f73d4b3a9938f1ec7093bb7db14e96b
+Turmeric plant,Turmeric plant\raw\149.jpg,Turmeric plant\04_149.jpg,selected,first 100 deterministic readable non-duplicate files,32c652c2036e9afe7fafa361eb88b9dcd42d2ffdb61a10263fcbab41db6f8c6d
+Turmeric plant,Turmeric plant\raw\15.jpg,Turmeric plant\04_15.jpg,selected,first 100 deterministic readable non-duplicate files,f1b5098266a9ec6b6b298e8fe91d83a6b7969952c415b741f1ff909a55b8acfe
+Turmeric plant,Turmeric plant\raw\150.jpg,Turmeric plant\04_150.jpg,selected,first 100 deterministic readable non-duplicate files,015804ad0f4b975be0a8ed8dd0cfd5d42d8acd1b5133de7b01324e94a95c16a1
+Turmeric plant,Turmeric plant\raw\151.jpg,Turmeric plant\04_151.jpg,selected,first 100 deterministic readable non-duplicate files,7217364b564b1e91b6d975d9f7c8cbbc1d52f3d3c70ddef946698be17bd92101
+Turmeric plant,Turmeric plant\raw\152.jpg,Turmeric plant\04_152.jpg,selected,first 100 deterministic readable non-duplicate files,835905aa1c9ef0fb9bcf1e155cba6e8f0e4dfd915d4d0f2f9df4427034336262
+Turmeric plant,Turmeric plant\raw\153.jpg,Turmeric plant\04_153.jpg,selected,first 100 deterministic readable non-duplicate files,66152be4fe598241f28a1db77939bd290f2525187e52bc629d633991a79cb429
+Turmeric plant,Turmeric plant\raw\154.jpg,Turmeric plant\04_154.jpg,selected,first 100 deterministic readable non-duplicate files,df307ee611794beb742985d910836dbafc0c6d59a43a8b6efd75584942202869
+Turmeric plant,Turmeric plant\raw\155.jpg,Turmeric plant\04_155.jpg,selected,first 100 deterministic readable non-duplicate files,8505885487ca95b635accf4c932984c67d71943ab9cb6ccdd51cff5afbca8676
+Turmeric plant,Turmeric plant\raw\156.jpg,Turmeric plant\04_156.jpg,selected,first 100 deterministic readable non-duplicate files,c4772ac1efe4c38eff8662c3c096c887ca51951113398168eb5a68ae99386347
+Turmeric plant,Turmeric plant\raw\157.jpg,Turmeric plant\04_157.jpg,selected,first 100 deterministic readable non-duplicate files,098fb7ab678e6a63f15fdf69c5913292caa0740a4654bb82b769db8e7bcfce9d
+Turmeric plant,Turmeric plant\raw\158.jpg,Turmeric plant\04_158.jpg,selected,first 100 deterministic readable non-duplicate files,2c17f33aae87b684713f87eeb491f1ab45bc6fc7f84c3149fe89cd4d8dce9304
+Turmeric plant,Turmeric plant\raw\159.jpg,Turmeric plant\04_159.jpg,selected,first 100 deterministic readable non-duplicate files,71718dcb5b122f28984d537a9571c87d065eb630613a96d073f8dcec37a530ab
+Turmeric plant,Turmeric plant\raw\16.jpg,Turmeric plant\04_16.jpg,selected,first 100 deterministic readable non-duplicate files,998e0b963c460df99b0bb31245d58b0561dc7b70d01199a9acec0c188638136d
+Turmeric plant,Turmeric plant\raw\160.jpg,Turmeric plant\04_160.jpg,selected,first 100 deterministic readable non-duplicate files,64a2ed8b4650fd821b1c74954b802746bc0c88fc0fbe1c5eff65d106ce29c160
+Turmeric plant,Turmeric plant\raw\161.jpg,Turmeric plant\04_161.jpg,selected,first 100 deterministic readable non-duplicate files,22e108e8ed454e0212dc8ccde6911112bdf069bbe574f7fa394cb94b98356e87
+Turmeric plant,Turmeric plant\raw\162.jpg,Turmeric plant\04_162.jpg,selected,first 100 deterministic readable non-duplicate files,a045853aa9210f71953ea38253702edb7295a02792bc26b304c11b1c93e03ea1
+Turmeric plant,Turmeric plant\raw\163.jpg,Turmeric plant\04_163.jpg,selected,first 100 deterministic readable non-duplicate files,814de53713814544a2cf7e73e207b0a2aa67414d4b3a5bcec9307a9479167ecc
+Turmeric plant,Turmeric plant\raw\164.jpg,Turmeric plant\04_164.jpg,selected,first 100 deterministic readable non-duplicate files,db9bbf0dce22ac83304fe4883ef4187733233fa23b67b6d7944064616caa125d
+Turmeric plant,Turmeric plant\raw\166.jpg,Turmeric plant\04_166.jpg,selected,first 100 deterministic readable non-duplicate files,f45ae2d01ae50eef9af5b28495773863ed9259836bc5333110caf9d9a0266c72
+Turmeric plant,Turmeric plant\raw\167.jpg,Turmeric plant\04_167.jpg,selected,first 100 deterministic readable non-duplicate files,c81a4949b04101eb946fdca8ea33dcf867b19979e9e61f0c920ed085c3242041
+Turmeric plant,Turmeric plant\raw\168.png,Turmeric plant\04_168.png,selected,first 100 deterministic readable non-duplicate files,47455e106adac7487ef789dbe45110440b364ee36fcfbb35d6e74bc743c0eff7
+Turmeric plant,Turmeric plant\raw\169.jpg,Turmeric plant\04_169.jpg,selected,first 100 deterministic readable non-duplicate files,25b42a8d17c259099091ce0680ae6dd5577ed1eb34fff8e665492b68a4d7ec7e
+Turmeric plant,Turmeric plant\raw\17.jpg,Turmeric plant\04_17.jpg,selected,first 100 deterministic readable non-duplicate files,43bef964db7ce9309896bf4e1b484643381ec939736efb6f80619b5d78841428
+Turmeric plant,Turmeric plant\raw\170.jpg,Turmeric plant\04_170.jpg,selected,first 100 deterministic readable non-duplicate files,9c44c5d74f358dcd6a3010ad733ab04969cbf193916f5ffbaea89fe500dc34e2
+Turmeric plant,Turmeric plant\raw\171.jpg,Turmeric plant\04_171.jpg,selected,first 100 deterministic readable non-duplicate files,6f66dcfeb6bc833e491ac547f746136ac1d7ddf4166fae3e893544c935c4ca2c
+Turmeric plant,Turmeric plant\raw\172.jpg,Turmeric plant\04_172.jpg,selected,first 100 deterministic readable non-duplicate files,6523fd171e2860cd9a3fb2142304d02aa8593292609148b398dd8f3c8ec73e92
+Turmeric plant,Turmeric plant\raw\173.jpg,Turmeric plant\04_173.jpg,selected,first 100 deterministic readable non-duplicate files,c061f3f2a935cf062b51af6703db2bfa2eadbf698ff29ee570cc2efc90019824
+Turmeric plant,Turmeric plant\raw\174.jpg,Turmeric plant\04_174.jpg,selected,first 100 deterministic readable non-duplicate files,a71613aa3c01cf28756499f47b47bad7f7ebf1273a378f79e0b428796bdb1670
+Turmeric plant,Turmeric plant\raw\175.jpg,Turmeric plant\04_175.jpg,selected,first 100 deterministic readable non-duplicate files,ef791944b7d3dc9aa66276a8a4c66349952c7ac8810eb22e580dc53dc34a0e8d
+Turmeric plant,Turmeric plant\raw\176.jpg,Turmeric plant\04_176.jpg,selected,first 100 deterministic readable non-duplicate files,1e81b3725766764be9252d4d31180bd43bbc73f19c9e45860bf8ff0029181050
+Turmeric plant,Turmeric plant\raw\177.jpg,Turmeric plant\04_177.jpg,selected,first 100 deterministic readable non-duplicate files,9b107fe52d59115a89d7a3961f843fb9436b4e3ff0ba98192f734cb09631a0e7
+Turmeric plant,Turmeric plant\raw\178.jpg,Turmeric plant\04_178.jpg,selected,first 100 deterministic readable non-duplicate files,70979d509793a658cb643acf2c8ce1936ee083ee6e83180c65d482f20d2009b8
+Turmeric plant,Turmeric plant\raw\179.jpeg,Turmeric plant\04_179.jpeg,selected,first 100 deterministic readable non-duplicate files,3e3c9d87a6ea1171b0e0204f8eab34a2f1a0c4f1e152f40e9c990217d6131648
+Turmeric plant,Turmeric plant\raw\18.jpg,Turmeric plant\04_18.jpg,selected,first 100 deterministic readable non-duplicate files,a3d38239602e0029bc58f9954f2997769531ff144cfdd2c2d9eb468b8b47729e
+Turmeric plant,Turmeric plant\raw\180.jpg,Turmeric plant\04_180.jpg,selected,first 100 deterministic readable non-duplicate files,195e1f847fff2a6ef7c858a4023ab60225078eb2d3cad19eada5bc3d1b74b5e6
+Turmeric plant,Turmeric plant\raw\181.jpg,Turmeric plant\04_181.jpg,selected,first 100 deterministic readable non-duplicate files,77ced648a8aea7451dc9bda5ce931e1e5b3a87b5dc5a90fec4f1c01031a91373
+Turmeric plant,Turmeric plant\raw\182.jpg,Turmeric plant\04_182.jpg,selected,first 100 deterministic readable non-duplicate files,4a94de30b95a2d362afd9b48a51cefe1a39967a92cf15b14dca999422972f044
+Turmeric plant,Turmeric plant\raw\183.jpg,Turmeric plant\04_183.jpg,selected,first 100 deterministic readable non-duplicate files,a2a75d36c7a668ed600292a6836effa2c79e066603dd199f33012a6ecb0e01a0
+Turmeric plant,Turmeric plant\raw\184.jpg,Turmeric plant\04_184.jpg,selected,first 100 deterministic readable non-duplicate files,e1b38a1cb75c5b813900670a976af87dfe43ff352e880ddf7163731dea7d0f70
+Turmeric plant,Turmeric plant\raw\185.jpg,Turmeric plant\04_185.jpg,selected,first 100 deterministic readable non-duplicate files,da6cf3adb8413cedfd7811aaffda34a7578f326e4fa1f3c0c4b8fa01c43db9d4
+Turmeric plant,Turmeric plant\raw\186.jpg,Turmeric plant\04_186.jpg,selected,first 100 deterministic readable non-duplicate files,e04d82c45884566cf34de80022c50ff67c855bf35e73cfa6565dd114a044889f
+Turmeric plant,Turmeric plant\raw\187.jpg,Turmeric plant\04_187.jpg,selected,first 100 deterministic readable non-duplicate files,ac318880817556085df1d770feceda5eccecc54b96790a9469275b64b03ff929
+Turmeric plant,Turmeric plant\raw\188.jpg,Turmeric plant\04_188.jpg,selected,first 100 deterministic readable non-duplicate files,116208ba0dc5c0cc69d38ece4bd5a266969566719cdc3a6e194545ceba55db76
+Turmeric plant,Turmeric plant\raw\189.jpg,Turmeric plant\04_189.jpg,selected,first 100 deterministic readable non-duplicate files,e71ce6ec2ca211baca83bc73cbc928dfa99bacc14efee4ceffb8abb53e3adad3
+Turmeric plant,Turmeric plant\raw\19.jpg,Turmeric plant\04_19.jpg,selected,first 100 deterministic readable non-duplicate files,e08846bb01d79071ab5361c009bc3476b141e7e65f3ce9eb163ea455044c7ac0
+Turmeric plant,Turmeric plant\raw\190.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\191.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\192.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\193.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\194.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\195.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\196.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\197.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\198.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\199.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\2.jpeg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\20.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\200.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\201.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\202.png,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\203.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\204.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\205.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\206.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\207.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\208.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\209.png,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\21.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\210.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\211.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\212.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\213.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\214.png,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\215.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\216.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\217.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\218.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\219.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\22.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\220.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\221.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\222.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\223.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\225.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\226.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\227.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\228.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\229.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\23.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\230.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\231.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\232.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\233.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\234.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\235.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\236.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\237.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\238.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\239.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\24.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\240.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\241.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\242.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\243.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\244.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\245.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\246.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\247.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\248.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\249.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\25.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\250.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\251.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\252.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\253.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\254.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\255.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\256.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\257.gif,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\258.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\259.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\26.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\260.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\261.png,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\262.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\263.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\264.jpeg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\265.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\266.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\267.png,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\268.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\269.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\27.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\270.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\271.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\272.jpeg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\273.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\274.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\275.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\28.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\29.png,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\3.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\30.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\31.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\32.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\33.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\34.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\35.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\36.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\37.jpeg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\39.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\4.png,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\40.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\41.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\42.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\43.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\44.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\45.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\46.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\47.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\48.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\49.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\5.png,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\50.png,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\51.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\52.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\53.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\54.jpeg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\55.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\56.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\57.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\58.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\59.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\6.jpeg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\60.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\61.jpeg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\62.jpeg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\63.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\64.jpeg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\65.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\66.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\67.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\68.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\69.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\7.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\70.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\71.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\72.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\73.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\74.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\75.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\76.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\77.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\78.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\79.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\8.png,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\80.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\81.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\82.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\83.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\84.png,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\85.png,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\86.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\87.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\88.jpeg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\89.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\9.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\90.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\91.jpeg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\92.jpeg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\93.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\94.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\95.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\96.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\97.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\98.jpg,,excluded,balanced sample cap,
+Turmeric plant,Turmeric plant\raw\99.jpg,,excluded,balanced sample cap,
+Ginger plant,D:\Study\SEM7\DM\assg_recover\dataset\Raw\Raw\Ginger plant\raw\171.jpg,,excluded,duplicate,
+Ginger plant,D:\Study\SEM7\DM\assg_recover\dataset\Raw\Raw\Ginger plant\raw\172.jpg,,excluded,duplicate,
+Ginger plant,D:\Study\SEM7\DM\assg_recover\dataset\Raw\Raw\Ginger plant\raw\184.jpg,,excluded,duplicate,
+Ginger plant,D:\Study\SEM7\DM\assg_recover\dataset\Raw\Raw\Ginger plant\raw\4.jpg,,excluded,duplicate,
+Ginger plant,D:\Study\SEM7\DM\assg_recover\dataset\Raw\Raw\Ginger plant\raw\65.jpg,,excluded,duplicate,
+Ginger plant,D:\Study\SEM7\DM\assg_recover\dataset\Raw\Raw\Ginger plant\raw\70.jpg,,excluded,duplicate,
+Ginger plant,D:\Study\SEM7\DM\assg_recover\dataset\Raw\Raw\Ginger plant\raw\87.jpg,,excluded,duplicate,
+Ginger plant,Ginger plant\raw\1.jpg,Ginger plant\05_1.jpg,selected,first 100 deterministic readable non-duplicate files,bdfc287b8e2038e527a682a6bcfc1fd42162d6dba8f0fff7c0b806e0b32e4bb3
+Ginger plant,Ginger plant\raw\10.jpg,Ginger plant\05_10.jpg,selected,first 100 deterministic readable non-duplicate files,c7fca37bf327f026e99c10b3484c4d5de7fc9e79d6e1ca373d5624f9e75195ba
+Ginger plant,Ginger plant\raw\100.jpg,Ginger plant\05_100.jpg,selected,first 100 deterministic readable non-duplicate files,e66be00e89f2a8b6bc833d0f5cced6190c42ad8b13d013eda0f5c7c787d61955
+Ginger plant,Ginger plant\raw\101.jpg,Ginger plant\05_101.jpg,selected,first 100 deterministic readable non-duplicate files,2fd029fa19f8176c6352b8ff06ab21f63f1d64fd7bc116ea11260deae06beb42
+Ginger plant,Ginger plant\raw\102.jpg,Ginger plant\05_102.jpg,selected,first 100 deterministic readable non-duplicate files,bb96bcd0fe2cdd460230fe3951bc4d7289e5556392ef46e71e7275be3f0ea59f
+Ginger plant,Ginger plant\raw\103.jpg,Ginger plant\05_103.jpg,selected,first 100 deterministic readable non-duplicate files,e1fc4b9fa35ae1360a0ad68eb550608fce8ab885edf04d78c53d72e9a36e5697
+Ginger plant,Ginger plant\raw\104.jpg,Ginger plant\05_104.jpg,selected,first 100 deterministic readable non-duplicate files,30508a3ec1a07a9c1c9fb431f4ef37d945e1f7f0b1952f71c1c0c0994c30880a
+Ginger plant,Ginger plant\raw\105.jpg,Ginger plant\05_105.jpg,selected,first 100 deterministic readable non-duplicate files,1f6a0011ae8d953e76c6ba59ac0f8a6010ad86c83271ac4ed9b52a612c777c96
+Ginger plant,Ginger plant\raw\106.jpg,Ginger plant\05_106.jpg,selected,first 100 deterministic readable non-duplicate files,3a8dadd07f744cefa24a8247fa81e3147eaa8932a44e0a787aa8b5f5c0b6085d
+Ginger plant,Ginger plant\raw\107.jpg,Ginger plant\05_107.jpg,selected,first 100 deterministic readable non-duplicate files,081d3a2c59d666c85e989541bc72456765a2330fd3f5876a1b561a64bc6fb93f
+Ginger plant,Ginger plant\raw\108.jpg,Ginger plant\05_108.jpg,selected,first 100 deterministic readable non-duplicate files,a03a4fa02001f110d52a2fc393e3f699f1574f0b376425200df3f9dc64b1fa0d
+Ginger plant,Ginger plant\raw\109.jpg,Ginger plant\05_109.jpg,selected,first 100 deterministic readable non-duplicate files,a6e3cd8f298cf63e24caf7f4f0fe3f4b4b193527d9215c1a8bd480cca8bb8eb2
+Ginger plant,Ginger plant\raw\11.jpg,Ginger plant\05_11.jpg,selected,first 100 deterministic readable non-duplicate files,228d9c59fe462d1050f6c5ec2489bf9e8434807ba4dbe96a4d493885ca9b6a8c
+Ginger plant,Ginger plant\raw\110.jpg,Ginger plant\05_110.jpg,selected,first 100 deterministic readable non-duplicate files,049717a466028822a5ebd26f79b155e452a35cd523fd6b23917820f44a88ba85
+Ginger plant,Ginger plant\raw\111.jpg,Ginger plant\05_111.jpg,selected,first 100 deterministic readable non-duplicate files,027377bb1cfa88829b815670db691389a76db182e7a175bd2ffc10d6cba354c1
+Ginger plant,Ginger plant\raw\112.jpg,Ginger plant\05_112.jpg,selected,first 100 deterministic readable non-duplicate files,b262632d58a6d88cfed932eab1d379a53ff59ed9b5439f01fa0b7fd922ae4e67
+Ginger plant,Ginger plant\raw\113.jpg,Ginger plant\05_113.jpg,selected,first 100 deterministic readable non-duplicate files,b1674c20deb2262fdc63a488f1c0a044e53c7887877c0544f264ee1a433b153a
+Ginger plant,Ginger plant\raw\114.png,Ginger plant\05_114.png,selected,first 100 deterministic readable non-duplicate files,a1edc71a4bdd165b664d116201c7553115208cb5748998a3ed543b906bee7e80
+Ginger plant,Ginger plant\raw\115.jpg,Ginger plant\05_115.jpg,selected,first 100 deterministic readable non-duplicate files,2209fbfde6c9d786c65757083dfb99ecdf2b245f51c28c99de7becd1add3fbf4
+Ginger plant,Ginger plant\raw\116.jpg,Ginger plant\05_116.jpg,selected,first 100 deterministic readable non-duplicate files,dcbb0c51c8ee87580e5b83deeb7033ac0685f5753f0484c748c273821b91394f
+Ginger plant,Ginger plant\raw\117.jpg,Ginger plant\05_117.jpg,selected,first 100 deterministic readable non-duplicate files,bbd176a1e605daa3b788f820a48d8520362899844de26e341cc2c1f84cf057e4
+Ginger plant,Ginger plant\raw\118.jpg,Ginger plant\05_118.jpg,selected,first 100 deterministic readable non-duplicate files,908d991cd608a242a04aac5e60fee48eaa248171aca9eae73ef5c6e59d84071e
+Ginger plant,Ginger plant\raw\119.jpg,Ginger plant\05_119.jpg,selected,first 100 deterministic readable non-duplicate files,6e1250ab48f8622a83d0611d7e1612156b52d9644ae4c906bbe161fb20e63998
+Ginger plant,Ginger plant\raw\12.jpg,Ginger plant\05_12.jpg,selected,first 100 deterministic readable non-duplicate files,eb20079ab7d11f695ee6b782ebb7b6b71c2ec0520c09aa4a58f48cc4005e536f
+Ginger plant,Ginger plant\raw\120.jpg,Ginger plant\05_120.jpg,selected,first 100 deterministic readable non-duplicate files,49c7d0cec20a068496ca1fedd01767e17f48dcc3792a53cc1625bc5bc0d09e0d
+Ginger plant,Ginger plant\raw\121.jpg,Ginger plant\05_121.jpg,selected,first 100 deterministic readable non-duplicate files,6eec151c75296beb7f71b25f406bd2e77609281d02c347ec78ef056e6bc0f2b9
+Ginger plant,Ginger plant\raw\122.jpg,Ginger plant\05_122.jpg,selected,first 100 deterministic readable non-duplicate files,6163a4c4cf29fe0ba9ab0413f46f6b492d19ea8e2fd74fa92d02d1664a276fe8
+Ginger plant,Ginger plant\raw\123.png,Ginger plant\05_123.png,selected,first 100 deterministic readable non-duplicate files,7f35f7a4435464c8771a5c7ac00787b9342c0a7281afca6e15a630f3256b874e
+Ginger plant,Ginger plant\raw\124.jpg,Ginger plant\05_124.jpg,selected,first 100 deterministic readable non-duplicate files,5846166de5774a0d2c8e1778c69cec5e0689d11d52b99accc86300d599a00359
+Ginger plant,Ginger plant\raw\125.png,Ginger plant\05_125.png,selected,first 100 deterministic readable non-duplicate files,c34cf64510211f66fc7acd936c1a0ae5c0c85db1d75d3b3a0d4b30f582b90869
+Ginger plant,Ginger plant\raw\126.jpg,Ginger plant\05_126.jpg,selected,first 100 deterministic readable non-duplicate files,39c4a249a1164345cd630d14d32f762d3e093344e321f2392e67295faafcd94b
+Ginger plant,Ginger plant\raw\127.jpg,Ginger plant\05_127.jpg,selected,first 100 deterministic readable non-duplicate files,78752d65fd2cb8e938fe6abc9b1ea5f8aff9103da7ab606a1cc1b6bb1e2456ab
+Ginger plant,Ginger plant\raw\128.jpg,Ginger plant\05_128.jpg,selected,first 100 deterministic readable non-duplicate files,a915ae4cee6234d98079788f892946c7129cdb902593cff4b22a8e87bd8af7ec
+Ginger plant,Ginger plant\raw\129.jpg,Ginger plant\05_129.jpg,selected,first 100 deterministic readable non-duplicate files,f41b19cb6b428896f16262f2917167eba53d3f43c401d87221b40bdd7baf738e
+Ginger plant,Ginger plant\raw\13.jpg,Ginger plant\05_13.jpg,selected,first 100 deterministic readable non-duplicate files,6d18c768cd034a8b56e988aea680bfdda35bd6f244a1feb690ec7b93a52881e3
+Ginger plant,Ginger plant\raw\130.png,Ginger plant\05_130.png,selected,first 100 deterministic readable non-duplicate files,55deaf5dfcc66acaad8f0b15d20eaf704440336efa920e58b59ccffee1a616b6
+Ginger plant,Ginger plant\raw\131.jpg,Ginger plant\05_131.jpg,selected,first 100 deterministic readable non-duplicate files,1a31c705ce577f0f9725b9254204c7d60b7d894f6625665b84d908d0a9ebc409
+Ginger plant,Ginger plant\raw\132.jpg,Ginger plant\05_132.jpg,selected,first 100 deterministic readable non-duplicate files,fd0faad5ad48bae34392b9452b9d150c80e4cd6787d41f04a072bd09618130f5
+Ginger plant,Ginger plant\raw\133.jpeg,Ginger plant\05_133.jpeg,selected,first 100 deterministic readable non-duplicate files,f1c5fcd30f1d2bdd96a43a5b7991057766ff29f2cc65c284fe9bf67ebdbda542
+Ginger plant,Ginger plant\raw\134.jpg,Ginger plant\05_134.jpg,selected,first 100 deterministic readable non-duplicate files,5d37d552fc5de29d02d0d8f6ad50111d1abf994533ffa286b0de909ed05e066f
+Ginger plant,Ginger plant\raw\135.jpg,Ginger plant\05_135.jpg,selected,first 100 deterministic readable non-duplicate files,01fbf908aa3074e0ebd05ef06ec29d0d9cd1ce54343eb18d5e0a407e5e4ce1a4
+Ginger plant,Ginger plant\raw\136.jpg,Ginger plant\05_136.jpg,selected,first 100 deterministic readable non-duplicate files,f5e5fc8c44832d6e10eebb46286faa9eaaee9a4693d85ee2950f29cd4fc74ac9
+Ginger plant,Ginger plant\raw\137.jpg,Ginger plant\05_137.jpg,selected,first 100 deterministic readable non-duplicate files,73947d12d46fe92db67f895628118660d3f8bf0d4cb6d424d025aa5adbc38002
+Ginger plant,Ginger plant\raw\138.png,Ginger plant\05_138.png,selected,first 100 deterministic readable non-duplicate files,7df80ed58498e4d2e2a8c781088f275734d82658211e9390adf9943ec65d40dc
+Ginger plant,Ginger plant\raw\139.jpg,Ginger plant\05_139.jpg,selected,first 100 deterministic readable non-duplicate files,994bb12d52ac6a0066b50c4ca3d8cb682f4d2a714dce057f2e74a0d4b7dfa3b2
+Ginger plant,Ginger plant\raw\14.jpg,Ginger plant\05_14.jpg,selected,first 100 deterministic readable non-duplicate files,e2af34ef41682f6ef0f7e62da61ffc4f1579fd3919927c2eb243da61b4a2c2c3
+Ginger plant,Ginger plant\raw\140.jpg,Ginger plant\05_140.jpg,selected,first 100 deterministic readable non-duplicate files,fc043aacbaf6ea3f1a73f68f72884b2e65430e6be6f2d5c21c6d508dd3363eb6
+Ginger plant,Ginger plant\raw\141.jpg,Ginger plant\05_141.jpg,selected,first 100 deterministic readable non-duplicate files,9c959ee5f2e1623cdec6ef760db2a0ef10fcfb29c98ba5a39a1a8c0fc2625e7d
+Ginger plant,Ginger plant\raw\142.jpg,Ginger plant\05_142.jpg,selected,first 100 deterministic readable non-duplicate files,31b83ccce4ce869a093ada3df29482aa006c7888958fee4c55935af23b96b5f8
+Ginger plant,Ginger plant\raw\143.jpg,Ginger plant\05_143.jpg,selected,first 100 deterministic readable non-duplicate files,9923869939ee8c5eb3d07f57e2e59b98e2782b597b40fe005ce41c573d9542d9
+Ginger plant,Ginger plant\raw\144.jpg,Ginger plant\05_144.jpg,selected,first 100 deterministic readable non-duplicate files,95566bbe43a822f6a33657f620be331afc852a521edc1d9f45e6d7d074266be2
+Ginger plant,Ginger plant\raw\145.png,Ginger plant\05_145.png,selected,first 100 deterministic readable non-duplicate files,7e8f58b9938b40081aadcba4bec9f78d9b46903be1ea4865bee5b34dec83d1b4
+Ginger plant,Ginger plant\raw\146.jpg,Ginger plant\05_146.jpg,selected,first 100 deterministic readable non-duplicate files,ed84f7397be96070b1fe60f70820eb0311ca70f24ec452f25d545157f959561a
+Ginger plant,Ginger plant\raw\147.jpg,Ginger plant\05_147.jpg,selected,first 100 deterministic readable non-duplicate files,b245d5d79bab97ca5f5dad3098a28aeeebf6aee0b8fa7f703424b52110646c31
+Ginger plant,Ginger plant\raw\148.jpg,Ginger plant\05_148.jpg,selected,first 100 deterministic readable non-duplicate files,0b7509812bf017342be0af8bb0f89a3621a186fcb85aa5a6811a5c6adc64a5f3
+Ginger plant,Ginger plant\raw\149.jpg,Ginger plant\05_149.jpg,selected,first 100 deterministic readable non-duplicate files,a5a68a9c6b2fdce687d6e112fc3b2f1c8519d9796c94832c14138f79129eab94
+Ginger plant,Ginger plant\raw\15.jpg,Ginger plant\05_15.jpg,selected,first 100 deterministic readable non-duplicate files,1b38437f3b9f43c9abaedd1741b2962c7f7ca29761239a6ccadc97884f3421a0
+Ginger plant,Ginger plant\raw\150.jpg,Ginger plant\05_150.jpg,selected,first 100 deterministic readable non-duplicate files,826b59cceab6a89100c513207ee030073f151f8120bec9800f7f72cf7b15f24a
+Ginger plant,Ginger plant\raw\151.jpg,Ginger plant\05_151.jpg,selected,first 100 deterministic readable non-duplicate files,3e0b4862c42053e25cb0c9b6fba18eca014efee6072ef53ee8ab69e7cb2b8dcc
+Ginger plant,Ginger plant\raw\152.jpg,Ginger plant\05_152.jpg,selected,first 100 deterministic readable non-duplicate files,cf38a736e226ed5ab6789bb95f68e7220ac3c716f3c495c2f7a470cff6b4a9f6
+Ginger plant,Ginger plant\raw\153.png,Ginger plant\05_153.png,selected,first 100 deterministic readable non-duplicate files,64271df97b3cc9fcbb2b65e1ec8d99f51bbe4cc6d8f76355e025f4f1b7922ed7
+Ginger plant,Ginger plant\raw\154.jpg,Ginger plant\05_154.jpg,selected,first 100 deterministic readable non-duplicate files,65f8832a936907feb048b78ca46636ebfd2f72ac13a899faabf8bab3c4916eb7
+Ginger plant,Ginger plant\raw\155.jpg,Ginger plant\05_155.jpg,selected,first 100 deterministic readable non-duplicate files,84c031320c7e456da67376f334167f2d255dfaaff23a15df3792c40ae88dfc42
+Ginger plant,Ginger plant\raw\156.jpg,Ginger plant\05_156.jpg,selected,first 100 deterministic readable non-duplicate files,12d2f66ca341aa521eb8579e18b021f86564ea34252d8cff2e41d1eec5febfcb
+Ginger plant,Ginger plant\raw\157.jpg,Ginger plant\05_157.jpg,selected,first 100 deterministic readable non-duplicate files,75e00fa5159c788d6e5d7b6942b9c3021a59ed2edf1bc852a0234b5ef9ab4469
+Ginger plant,Ginger plant\raw\158.jpg,Ginger plant\05_158.jpg,selected,first 100 deterministic readable non-duplicate files,6b4ea309f9e28a22d4bf04799cee6f222c05b2b25063a762ae6f924fffb16cd4
+Ginger plant,Ginger plant\raw\159.jpg,Ginger plant\05_159.jpg,selected,first 100 deterministic readable non-duplicate files,a891b79a3a2bd7ba53bd7cc369253226f0552310ae48d60cc26ff2393dfef3fe
+Ginger plant,Ginger plant\raw\16.jpg,Ginger plant\05_16.jpg,selected,first 100 deterministic readable non-duplicate files,83a424579db684a9f8180fdd53c5d61af1d370becbcf9cf82313cce305febaf5
+Ginger plant,Ginger plant\raw\160.jpg,Ginger plant\05_160.jpg,selected,first 100 deterministic readable non-duplicate files,1dba427a982012a4dabae747399f711004be115c593c209aba0ca1e34b07d993
+Ginger plant,Ginger plant\raw\161.jpg,Ginger plant\05_161.jpg,selected,first 100 deterministic readable non-duplicate files,e9bdb9aeaae37283c1f1743f894434b355123bca182dd0a98f07fc98228f195f
+Ginger plant,Ginger plant\raw\162.jpg,Ginger plant\05_162.jpg,selected,first 100 deterministic readable non-duplicate files,c00920351417bed31a450192eaa5dda953d712636ebf3910c96a4b319a356db5
+Ginger plant,Ginger plant\raw\163.jpg,Ginger plant\05_163.jpg,selected,first 100 deterministic readable non-duplicate files,ff1ff00bd076256f42b7e05bc41fb82cd51802fcfb96e49af03653a12e777c8d
+Ginger plant,Ginger plant\raw\164.jpg,Ginger plant\05_164.jpg,selected,first 100 deterministic readable non-duplicate files,5bc02f87095904940908b989cb800b9a3ef7d2ac4c469cad7140364aef10ae08
+Ginger plant,Ginger plant\raw\165.jpg,Ginger plant\05_165.jpg,selected,first 100 deterministic readable non-duplicate files,e345399f062b94ea454c86dc3e581905fe126bbbf8df1c072fe216f76ac89a54
+Ginger plant,Ginger plant\raw\166.jpg,Ginger plant\05_166.jpg,selected,first 100 deterministic readable non-duplicate files,514ab7e2f54d11bdcb73ac96be6e697b63cf43e6cc17245d5521057fbb2cd747
+Ginger plant,Ginger plant\raw\167.jpg,Ginger plant\05_167.jpg,selected,first 100 deterministic readable non-duplicate files,9cc5f94e1724e315cc1030a7f24740776c956519714315a07206fa4ff25bf764
+Ginger plant,Ginger plant\raw\168.jpg,Ginger plant\05_168.jpg,selected,first 100 deterministic readable non-duplicate files,722df7b388e95b50e41df9a0c3938e5fed763f987d201c3b147d91e492f167f5
+Ginger plant,Ginger plant\raw\169.jpg,Ginger plant\05_169.jpg,selected,first 100 deterministic readable non-duplicate files,1a406fd642c4c1c678d0fed5b5ce19c64d989d42bff4d417c8205907eb01f2eb
+Ginger plant,Ginger plant\raw\17.jpg,Ginger plant\05_17.jpg,selected,first 100 deterministic readable non-duplicate files,b7f5edc769c8a34ef060b088b7d3f7b9fc71700c80ae67bff82f9433b4b2b6a8
+Ginger plant,Ginger plant\raw\170.jpg,Ginger plant\05_170.jpg,selected,first 100 deterministic readable non-duplicate files,f4a67ec16e2a343dd03eafddcf8ebb8725b7c694321117bfe9067e244ad99d1a
+Ginger plant,Ginger plant\raw\173.jpg,Ginger plant\05_173.jpg,selected,first 100 deterministic readable non-duplicate files,45b7e0f2d16cb8bbc1f0f6a21bdea2de00a82f2325ce429a475863eec11d8554
+Ginger plant,Ginger plant\raw\174.jpg,Ginger plant\05_174.jpg,selected,first 100 deterministic readable non-duplicate files,95e6d61e14d522c35d86c1311315b6f1b430d349f9da9596c0051e7df48b4992
+Ginger plant,Ginger plant\raw\175.jpg,Ginger plant\05_175.jpg,selected,first 100 deterministic readable non-duplicate files,dc8809da4b74501d442cf95338d14928f155371b89580833ce881c6c59ecb424
+Ginger plant,Ginger plant\raw\176.jpg,Ginger plant\05_176.jpg,selected,first 100 deterministic readable non-duplicate files,b42a95efedc9523c3d16b6a4ef3cca0f14d5211c3b87a901c34b13a968ee94bf
+Ginger plant,Ginger plant\raw\177.jpg,Ginger plant\05_177.jpg,selected,first 100 deterministic readable non-duplicate files,62bb0c97dca97ed0882b986a02b43b202f6cbc42b80d258e1273361d1ca6f03f
+Ginger plant,Ginger plant\raw\178.jpg,Ginger plant\05_178.jpg,selected,first 100 deterministic readable non-duplicate files,389097130fd15f5bc4a4d3dec6147565abe439a04306cf99d114584f8b969d27
+Ginger plant,Ginger plant\raw\179.jpg,Ginger plant\05_179.jpg,selected,first 100 deterministic readable non-duplicate files,f9d18314ae60b8c78cd415e8c3392310bc225b9dc5ad9baf1af319d43bdf0d35
+Ginger plant,Ginger plant\raw\18.jpg,Ginger plant\05_18.jpg,selected,first 100 deterministic readable non-duplicate files,65bcd969172a05eeff1aec588f6592b48b153537f718e82515f809d248b45f05
+Ginger plant,Ginger plant\raw\180.jpg,Ginger plant\05_180.jpg,selected,first 100 deterministic readable non-duplicate files,d6bab12ce28491c5f980642b04c2841628505d15f93a3e463e43c51efc00cd9e
+Ginger plant,Ginger plant\raw\181.jpg,Ginger plant\05_181.jpg,selected,first 100 deterministic readable non-duplicate files,21a98e8bcd2d409c08c757c9b5f96f84458346fa75f764706d1eaf3d425f5fb7
+Ginger plant,Ginger plant\raw\182.png,Ginger plant\05_182.png,selected,first 100 deterministic readable non-duplicate files,93f8c5b2d648944f8324d1a43d2ad35fcd67f23305f22de07fd4ede769af2da7
+Ginger plant,Ginger plant\raw\183.jpeg,Ginger plant\05_183.jpeg,selected,first 100 deterministic readable non-duplicate files,59787e9a7c6dd0061f9ac00a70e85ec43da2b7eba1882ca722dd940aa20f9bea
+Ginger plant,Ginger plant\raw\185.jpg,Ginger plant\05_185.jpg,selected,first 100 deterministic readable non-duplicate files,a5692f9f3ea9c64ad1208826d990af161fbe88cb3772117aabe629ad6e27c699
+Ginger plant,Ginger plant\raw\186.jpg,Ginger plant\05_186.jpg,selected,first 100 deterministic readable non-duplicate files,df8c8fcf6371b1cd64b391662a564010b8d01f169233a939a7fa350c998b41aa
+Ginger plant,Ginger plant\raw\187.jpg,Ginger plant\05_187.jpg,selected,first 100 deterministic readable non-duplicate files,a0d2bc040816cbd15b7fba719f22110cca772d8771e45548d438822c07047821
+Ginger plant,Ginger plant\raw\188.jpg,Ginger plant\05_188.jpg,selected,first 100 deterministic readable non-duplicate files,b0bf2ed8d4a1c5a706a0a9a45d86952c98178bfbfce042462a5735b43a156c7b
+Ginger plant,Ginger plant\raw\189.jpg,Ginger plant\05_189.jpg,selected,first 100 deterministic readable non-duplicate files,2c814087395f71ee76d5eab07f3ee56c371934e885376b1b71160a5625c73a7f
+Ginger plant,Ginger plant\raw\19.jpg,Ginger plant\05_19.jpg,selected,first 100 deterministic readable non-duplicate files,1b891f18cebcdb9527eafbd75f1c331f477b479c8f8edf4f89090e1cb7ed73f1
+Ginger plant,Ginger plant\raw\190.jpg,Ginger plant\05_190.jpg,selected,first 100 deterministic readable non-duplicate files,c59465182cb10d6e9a570b72a442b78cdbcd22891e044104d1db1a1a3541aea1
+Ginger plant,Ginger plant\raw\191.jpg,Ginger plant\05_191.jpg,selected,first 100 deterministic readable non-duplicate files,3dd3c5dabe21ef8992542b3a8e52dec57a56b652cb84aa0092c50a9540150c2f
+Ginger plant,Ginger plant\raw\192.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\193.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\194.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\195.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\196.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\197.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\198.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\199.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\2.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\20.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\200.png,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\201.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\202.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\203.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\204.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\205.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\206.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\207.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\208.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\209.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\21.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\210.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\211.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\212.png,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\213.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\214.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\215.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\216.png,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\217.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\218.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\219.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\22.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\220.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\221.jpeg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\222.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\223.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\224.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\225.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\226.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\227.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\228.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\229.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\23.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\230.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\231.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\232.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\233.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\234.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\235.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\236.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\237.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\238.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\239.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\24.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\240.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\241.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\242.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\243.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\244.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\245.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\246.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\247.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\248.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\249.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\25.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\250.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\251.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\252.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\253.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\254.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\255.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\256.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\257.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\258.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\259.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\26.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\260.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\261.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\262.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\263.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\264.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\265.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\266.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\267.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\268.jpeg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\269.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\27.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\270.jpeg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\271.jpeg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\272.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\273.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\274.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\275.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\276.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\28.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\29.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\3.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\30.png,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\31.png,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\32.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\33.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\34.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\35.jpeg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\36.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\37.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\38.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\39.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\40.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\41.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\42.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\43.jpeg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\44.jpeg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\45.jpeg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\46.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\47.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\48.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\49.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\5.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\50.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\51.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\52.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\53.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\54.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\55.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\56.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\57.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\58.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\59.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\6.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\60.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\61.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\62.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\63.jpeg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\64.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\66.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\67.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\68.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\69.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\7.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\71.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\72.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\73.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\74.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\75.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\76.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\77.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\78.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\79.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\8.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\80.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\81.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\82.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\83.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\84.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\85.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\86.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\88.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\89.png,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\9.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\90.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\91.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\92.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\93.png,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\94.png,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\95.png,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\96.png,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\97.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\98.jpg,,excluded,balanced sample cap,
+Ginger plant,Ginger plant\raw\99.jpg,,excluded,balanced sample cap,
