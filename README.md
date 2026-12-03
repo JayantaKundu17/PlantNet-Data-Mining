@@ -2,6 +2,14 @@
 
 An end-to-end Data Mining project focused on agricultural plant image analysis, feature extraction, data preprocessing, correlation analysis, and machine learning-based classification.
 
+## Visuals
+
+<img width="2160" height="1800" alt="correlation_heatmap" src="https://github.com/user-attachments/assets/4ddd71ee-1359-4507-bcf1-c36e619ebf73" />
+<img width="1152" height="864" alt="knn_confusion_matrix" src="https://github.com/user-attachments/assets/75b537f1-35d4-4cdb-8897-5a4bc8c774fb" />
+<img width="1152" height="864" alt="gaussian_nb_confusion_matrix" src="https://github.com/user-attachments/assets/4eaf72df-8c4e-470a-9e90-a42b31463c1a" />
+<img width="1152" height="864" alt="decision_tree_confusion_matrix" src="https://github.com/user-attachments/assets/5ff93c7d-d62f-4f4e-9145-22434f97371f" />
+
+
 ## Overview
 
 PlantNet is an image-based agricultural data mining project that explores the application of machine learning techniques to identify and classify plant images.
